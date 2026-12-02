@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-cream text-ink font-body antialiased;
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-baby px-8 py-3 text-sm font-semibold text-ink transition hover:bg-rose hover:text-white shadow-soft;
+  }
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-full border border-rose bg-white px-8 py-3 text-sm font-semibold text-rose transition hover:bg-pastel;
+  }
+  .section-badge {
+    @apply inline-block rounded-full bg-pastel px-4 py-1 text-xs font-semibold uppercase tracking-widest text-rose;
+  }
+}
