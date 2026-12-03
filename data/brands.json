@@ -1,0 +1,176 @@
+{
+   "brands" : [
+      {
+         "brand_id" : "haus-labs",
+         "brand_name" : "Haus Labs",
+         "category" : "international",
+         "data_quality_notes" : null,
+         "logo_reference" : null,
+         "official_website" : "https://hauslabs.com"
+      },
+      {
+         "brand_id" : "rare-beauty",
+         "brand_name" : "Rare Beauty",
+         "category" : "international",
+         "data_quality_notes" : null,
+         "logo_reference" : null,
+         "official_website" : "https://www.rarebeauty.com"
+      },
+      {
+         "brand_id" : "fenty-beauty",
+         "brand_name" : "Fenty Beauty",
+         "category" : "international",
+         "data_quality_notes" : null,
+         "logo_reference" : null,
+         "official_website" : "https://fentybeauty.com"
+      },
+      {
+         "brand_id" : "charlotte-tilbury",
+         "brand_name" : "Charlotte Tilbury",
+         "category" : "international",
+         "data_quality_notes" : null,
+         "logo_reference" : null,
+         "official_website" : "https://www.charlottetilbury.com"
+      },
+      {
+         "brand_id" : "armani",
+         "brand_name" : "Armani",
+         "category" : "international",
+         "data_quality_notes" : "Listed as \"Armani\" in SLAYDE AI brand list; extraction data uses the full name \"Giorgio Armani\".",
+         "logo_reference" : null,
+         "official_website" : "https://www.giorgioarmanibeauty.com"
+      },
+      {
+         "brand_id" : "maybelline",
+         "brand_name" : "Maybelline",
+         "category" : "international",
+         "data_quality_notes" : null,
+         "logo_reference" : null,
+         "official_website" : "https://www.maybelline.com"
+      },
+      {
+         "brand_id" : "huda-beauty",
+         "brand_name" : "Huda Beauty",
+         "category" : "international",
+         "data_quality_notes" : null,
+         "logo_reference" : null,
+         "official_website" : "https://hudabeauty.com"
+      },
+      {
+         "brand_id" : "loreal",
+         "brand_name" : "L'Oreal",
+         "category" : "international",
+         "data_quality_notes" : "Listed as \"L'Oreal\" in SLAYDE AI brand list; extraction data uses \"L'Oréal Paris\".",
+         "logo_reference" : null,
+         "official_website" : "https://www.lorealparis.com.my"
+      },
+      {
+         "brand_id" : "dior",
+         "brand_name" : "Dior",
+         "category" : "international",
+         "data_quality_notes" : null,
+         "logo_reference" : null,
+         "official_website" : "https://www.dior.com"
+      },
+      {
+         "brand_id" : "mac",
+         "brand_name" : "MAC",
+         "category" : "international",
+         "data_quality_notes" : "Listed as \"MAC\" in SLAYDE AI brand list; extraction data uses \"MAC Cosmetics\".",
+         "logo_reference" : null,
+         "official_website" : "https://www.maccosmetics.com"
+      },
+      {
+         "brand_id" : "nars",
+         "brand_name" : "NARS",
+         "category" : "international",
+         "data_quality_notes" : null,
+         "logo_reference" : null,
+         "official_website" : "https://www.narscosmetics.com"
+      },
+      {
+         "brand_id" : "alha-alfa",
+         "brand_name" : "Alha Alfa",
+         "category" : "local",
+         "data_quality_notes" : null,
+         "logo_reference" : null,
+         "official_website" : "https://alhaalfa.com"
+      },
+      {
+         "brand_id" : "maaez",
+         "brand_name" : "Maaez",
+         "category" : "local",
+         "data_quality_notes" : null,
+         "logo_reference" : null,
+         "official_website" : "https://www.maaez.com"
+      },
+      {
+         "brand_id" : "sobella",
+         "brand_name" : "Sobella",
+         "category" : "local",
+         "data_quality_notes" : null,
+         "logo_reference" : null,
+         "official_website" : null
+      },
+      {
+         "brand_id" : "okaya",
+         "brand_name" : "Okaya",
+         "category" : "local",
+         "data_quality_notes" : null,
+         "logo_reference" : null,
+         "official_website" : "https://okaya.co"
+      },
+      {
+         "brand_id" : "wawa",
+         "brand_name" : "Wawa",
+         "category" : "local",
+         "data_quality_notes" : null,
+         "logo_reference" : null,
+         "official_website" : null
+      },
+      {
+         "brand_id" : "sally",
+         "brand_name" : "Sally",
+         "category" : "local",
+         "data_quality_notes" : "No foundation products or shades verified as of extraction date (2026-12-02). Placeholder product record documents this gap; do not treat as a real product.",
+         "logo_reference" : null,
+         "official_website" : "https://sallybeautyofficial.com/shop/"
+      },
+      {
+         "brand_id" : "cubre-mi",
+         "brand_name" : "Cubre Mi",
+         "category" : "local",
+         "data_quality_notes" : "No official website found. Data sourced from a Lazada MY retailer listing (verification_status: brand_listed_only).",
+         "logo_reference" : null,
+         "official_website" : null
+      },
+      {
+         "brand_id" : "salju",
+         "brand_name" : "Salju",
+         "category" : "local",
+         "data_quality_notes" : null,
+         "logo_reference" : null,
+         "official_website" : null
+      },
+      {
+         "brand_id" : "syedewa",
+         "brand_name" : "Syedewa",
+         "category" : "local",
+         "data_quality_notes" : null,
+         "logo_reference" : null,
+         "official_website" : null
+      },
+      {
+         "brand_id" : "troy-ling",
+         "brand_name" : "Troy Ling",
+         "category" : "local",
+         "data_quality_notes" : "No official website found. Data sourced from Carousell MY reseller listings (verification_status: brand_listed_only).",
+         "logo_reference" : null,
+         "official_website" : null
+      }
+   ],
+   "database" : "SLAYDE_AI_FOUNDATION_DB",
+   "generated_date" : "2026-12-03",
+   "generated_from" : "master_foundation_shades.json (extraction_date 2026-12-02)",
+   "total_brands" : 21
+}
