@@ -1,0 +1,2752 @@
+{
+ "database": "SLAYDE_AI_FOUNDATION_DB",
+ "file": "official_hex_overrides.json",
+ "created": "2026-12-03",
+ "source": "data/ingestion_dry_run_preview.csv (validated dry-run, 304/304 PASS)",
+ "provenance": {
+  "fenty-beauty": "fentybeauty.com PDP shade-picker background-color values (validated in fenty_mapping_validation_report.md)",
+  "mac": "maccosmetics.com PDP shade-picker chip swatches",
+  "haus-labs": "hauslabs.com PDP swatches__hex elements",
+  "huda-beauty": "hudabeauty.com PDP data-option-swatch-value attributes"
+ },
+ "rules": "Applied by scripts/build_database.pl ONLY to shade records whose hex_swatch is empty. Never overwrites existing official HEX/LAB. Sets hex_swatch, verification_status=brand_swatch_data, source_url. skin_depth/undertone/lab untouched.",
+ "total_overrides": 304,
+ "overrides": [
+  {
+   "shade_id": "fenty-beauty--pro-filt-r-fluid-flex-natural-matte-longwear-foundation--106n-106n",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--pro-filt-r-fluid-flex-natural-matte-longwear-foundation",
+   "shade_name": "106N",
+   "hex_swatch": "#f4cdb9",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/products/pro-filtr-fluid-flex-natural-matte-longwear-foundation-386w"
+  },
+  {
+   "shade_id": "fenty-beauty--pro-filt-r-fluid-flex-natural-matte-longwear-foundation--116c-116c",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--pro-filt-r-fluid-flex-natural-matte-longwear-foundation",
+   "shade_name": "116C",
+   "hex_swatch": "#f1c1a6",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/products/pro-filtr-fluid-flex-natural-matte-longwear-foundation-386w"
+  },
+  {
+   "shade_id": "fenty-beauty--pro-filt-r-fluid-flex-natural-matte-longwear-foundation--126n-126n",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--pro-filt-r-fluid-flex-natural-matte-longwear-foundation",
+   "shade_name": "126N",
+   "hex_swatch": "#e6b89b",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/products/pro-filtr-fluid-flex-natural-matte-longwear-foundation-386w"
+  },
+  {
+   "shade_id": "fenty-beauty--pro-filt-r-fluid-flex-natural-matte-longwear-foundation--136n-136n",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--pro-filt-r-fluid-flex-natural-matte-longwear-foundation",
+   "shade_name": "136N",
+   "hex_swatch": "#e5b694",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/products/pro-filtr-fluid-flex-natural-matte-longwear-foundation-386w"
+  },
+  {
+   "shade_id": "fenty-beauty--pro-filt-r-fluid-flex-natural-matte-longwear-foundation--146n-146n",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--pro-filt-r-fluid-flex-natural-matte-longwear-foundation",
+   "shade_name": "146N",
+   "hex_swatch": "#daad90",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/products/pro-filtr-fluid-flex-natural-matte-longwear-foundation-386w"
+  },
+  {
+   "shade_id": "fenty-beauty--pro-filt-r-fluid-flex-natural-matte-longwear-foundation--156c-156c",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--pro-filt-r-fluid-flex-natural-matte-longwear-foundation",
+   "shade_name": "156C",
+   "hex_swatch": "#d5aa8b",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/products/pro-filtr-fluid-flex-natural-matte-longwear-foundation-386w"
+  },
+  {
+   "shade_id": "fenty-beauty--pro-filt-r-fluid-flex-natural-matte-longwear-foundation--166n-166n",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--pro-filt-r-fluid-flex-natural-matte-longwear-foundation",
+   "shade_name": "166N",
+   "hex_swatch": "#daab89",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/products/pro-filtr-fluid-flex-natural-matte-longwear-foundation-386w"
+  },
+  {
+   "shade_id": "fenty-beauty--pro-filt-r-fluid-flex-natural-matte-longwear-foundation--176c-176c",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--pro-filt-r-fluid-flex-natural-matte-longwear-foundation",
+   "shade_name": "176C",
+   "hex_swatch": "#d8a688",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/products/pro-filtr-fluid-flex-natural-matte-longwear-foundation-386w"
+  },
+  {
+   "shade_id": "fenty-beauty--pro-filt-r-fluid-flex-natural-matte-longwear-foundation--186n-186n",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--pro-filt-r-fluid-flex-natural-matte-longwear-foundation",
+   "shade_name": "186N",
+   "hex_swatch": "#d1a37e",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/products/pro-filtr-fluid-flex-natural-matte-longwear-foundation-386w"
+  },
+  {
+   "shade_id": "fenty-beauty--pro-filt-r-fluid-flex-natural-matte-longwear-foundation--196n-196n",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--pro-filt-r-fluid-flex-natural-matte-longwear-foundation",
+   "shade_name": "196N",
+   "hex_swatch": "#cb9b7d",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/products/pro-filtr-fluid-flex-natural-matte-longwear-foundation-386w"
+  },
+  {
+   "shade_id": "fenty-beauty--pro-filt-r-fluid-flex-natural-matte-longwear-foundation--206w-206w",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--pro-filt-r-fluid-flex-natural-matte-longwear-foundation",
+   "shade_name": "206W",
+   "hex_swatch": "#cda083",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/products/pro-filtr-fluid-flex-natural-matte-longwear-foundation-386w"
+  },
+  {
+   "shade_id": "fenty-beauty--pro-filt-r-fluid-flex-natural-matte-longwear-foundation--216n-216n",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--pro-filt-r-fluid-flex-natural-matte-longwear-foundation",
+   "shade_name": "216N",
+   "hex_swatch": "#d6a47d",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/products/pro-filtr-fluid-flex-natural-matte-longwear-foundation-386w"
+  },
+  {
+   "shade_id": "fenty-beauty--pro-filt-r-fluid-flex-natural-matte-longwear-foundation--226w-226w",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--pro-filt-r-fluid-flex-natural-matte-longwear-foundation",
+   "shade_name": "226W",
+   "hex_swatch": "#d1a178",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/products/pro-filtr-fluid-flex-natural-matte-longwear-foundation-386w"
+  },
+  {
+   "shade_id": "fenty-beauty--pro-filt-r-fluid-flex-natural-matte-longwear-foundation--236n-236n",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--pro-filt-r-fluid-flex-natural-matte-longwear-foundation",
+   "shade_name": "236N",
+   "hex_swatch": "#d4a17b",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/products/pro-filtr-fluid-flex-natural-matte-longwear-foundation-386w"
+  },
+  {
+   "shade_id": "fenty-beauty--pro-filt-r-fluid-flex-natural-matte-longwear-foundation--256w-256w",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--pro-filt-r-fluid-flex-natural-matte-longwear-foundation",
+   "shade_name": "256W",
+   "hex_swatch": "#ce9e7d",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/products/pro-filtr-fluid-flex-natural-matte-longwear-foundation-386w"
+  },
+  {
+   "shade_id": "fenty-beauty--pro-filt-r-fluid-flex-natural-matte-longwear-foundation--266c-266c",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--pro-filt-r-fluid-flex-natural-matte-longwear-foundation",
+   "shade_name": "266C",
+   "hex_swatch": "#cb9c7e",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/products/pro-filtr-fluid-flex-natural-matte-longwear-foundation-386w"
+  },
+  {
+   "shade_id": "fenty-beauty--pro-filt-r-fluid-flex-natural-matte-longwear-foundation--276n-276n",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--pro-filt-r-fluid-flex-natural-matte-longwear-foundation",
+   "shade_name": "276N",
+   "hex_swatch": "#cc9976",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/products/pro-filtr-fluid-flex-natural-matte-longwear-foundation-386w"
+  },
+  {
+   "shade_id": "fenty-beauty--pro-filt-r-fluid-flex-natural-matte-longwear-foundation--286w-286w",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--pro-filt-r-fluid-flex-natural-matte-longwear-foundation",
+   "shade_name": "286W",
+   "hex_swatch": "#c9966f",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/products/pro-filtr-fluid-flex-natural-matte-longwear-foundation-386w"
+  },
+  {
+   "shade_id": "fenty-beauty--pro-filt-r-fluid-flex-natural-matte-longwear-foundation--296n-296n",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--pro-filt-r-fluid-flex-natural-matte-longwear-foundation",
+   "shade_name": "296N",
+   "hex_swatch": "#c48f6c",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/products/pro-filtr-fluid-flex-natural-matte-longwear-foundation-386w"
+  },
+  {
+   "shade_id": "fenty-beauty--pro-filt-r-fluid-flex-natural-matte-longwear-foundation--306n-306n",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--pro-filt-r-fluid-flex-natural-matte-longwear-foundation",
+   "shade_name": "306N",
+   "hex_swatch": "#c4946b",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/products/pro-filtr-fluid-flex-natural-matte-longwear-foundation-386w"
+  },
+  {
+   "shade_id": "fenty-beauty--pro-filt-r-fluid-flex-natural-matte-longwear-foundation--316n-316n",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--pro-filt-r-fluid-flex-natural-matte-longwear-foundation",
+   "shade_name": "316N",
+   "hex_swatch": "#b88864",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/products/pro-filtr-fluid-flex-natural-matte-longwear-foundation-386w"
+  },
+  {
+   "shade_id": "fenty-beauty--pro-filt-r-fluid-flex-natural-matte-longwear-foundation--326n-326n",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--pro-filt-r-fluid-flex-natural-matte-longwear-foundation",
+   "shade_name": "326N",
+   "hex_swatch": "#c38f6b",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/products/pro-filtr-fluid-flex-natural-matte-longwear-foundation-386w"
+  },
+  {
+   "shade_id": "fenty-beauty--pro-filt-r-fluid-flex-natural-matte-longwear-foundation--336n-336n",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--pro-filt-r-fluid-flex-natural-matte-longwear-foundation",
+   "shade_name": "336N",
+   "hex_swatch": "#b8805b",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/products/pro-filtr-fluid-flex-natural-matte-longwear-foundation-386w"
+  },
+  {
+   "shade_id": "fenty-beauty--pro-filt-r-fluid-flex-natural-matte-longwear-foundation--346n-346n",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--pro-filt-r-fluid-flex-natural-matte-longwear-foundation",
+   "shade_name": "346N",
+   "hex_swatch": "#b67d58",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/products/pro-filtr-fluid-flex-natural-matte-longwear-foundation-386w"
+  },
+  {
+   "shade_id": "fenty-beauty--pro-filt-r-fluid-flex-natural-matte-longwear-foundation--356w-356w",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--pro-filt-r-fluid-flex-natural-matte-longwear-foundation",
+   "shade_name": "356W",
+   "hex_swatch": "#bd8459",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/products/pro-filtr-fluid-flex-natural-matte-longwear-foundation-386w"
+  },
+  {
+   "shade_id": "fenty-beauty--pro-filt-r-fluid-flex-natural-matte-longwear-foundation--366n-366n",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--pro-filt-r-fluid-flex-natural-matte-longwear-foundation",
+   "shade_name": "366N",
+   "hex_swatch": "#bf8c63",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/products/pro-filtr-fluid-flex-natural-matte-longwear-foundation-386w"
+  },
+  {
+   "shade_id": "fenty-beauty--pro-filt-r-fluid-flex-natural-matte-longwear-foundation--376n-376n",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--pro-filt-r-fluid-flex-natural-matte-longwear-foundation",
+   "shade_name": "376N",
+   "hex_swatch": "#b98662",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/products/pro-filtr-fluid-flex-natural-matte-longwear-foundation-386w"
+  },
+  {
+   "shade_id": "fenty-beauty--pro-filt-r-fluid-flex-natural-matte-longwear-foundation--386w-386w",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--pro-filt-r-fluid-flex-natural-matte-longwear-foundation",
+   "shade_name": "386W",
+   "hex_swatch": "#ba855e",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/products/pro-filtr-fluid-flex-natural-matte-longwear-foundation-386w"
+  },
+  {
+   "shade_id": "fenty-beauty--pro-filt-r-fluid-flex-natural-matte-longwear-foundation--396n-396n",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--pro-filt-r-fluid-flex-natural-matte-longwear-foundation",
+   "shade_name": "396N",
+   "hex_swatch": "#aa7953",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/products/pro-filtr-fluid-flex-natural-matte-longwear-foundation-386w"
+  },
+  {
+   "shade_id": "fenty-beauty--pro-filt-r-fluid-flex-natural-matte-longwear-foundation--406n-406n",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--pro-filt-r-fluid-flex-natural-matte-longwear-foundation",
+   "shade_name": "406N",
+   "hex_swatch": "#ad764e",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/products/pro-filtr-fluid-flex-natural-matte-longwear-foundation-386w"
+  },
+  {
+   "shade_id": "fenty-beauty--pro-filt-r-fluid-flex-natural-matte-longwear-foundation--416w-416w",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--pro-filt-r-fluid-flex-natural-matte-longwear-foundation",
+   "shade_name": "416W",
+   "hex_swatch": "#ae7447",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/products/pro-filtr-fluid-flex-natural-matte-longwear-foundation-386w"
+  },
+  {
+   "shade_id": "fenty-beauty--pro-filt-r-fluid-flex-natural-matte-longwear-foundation--426w-426w",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--pro-filt-r-fluid-flex-natural-matte-longwear-foundation",
+   "shade_name": "426W",
+   "hex_swatch": "#b47345",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/products/pro-filtr-fluid-flex-natural-matte-longwear-foundation-386w"
+  },
+  {
+   "shade_id": "fenty-beauty--pro-filt-r-fluid-flex-natural-matte-longwear-foundation--436n-436n",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--pro-filt-r-fluid-flex-natural-matte-longwear-foundation",
+   "shade_name": "436N",
+   "hex_swatch": "#a46a40",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/products/pro-filtr-fluid-flex-natural-matte-longwear-foundation-386w"
+  },
+  {
+   "shade_id": "fenty-beauty--pro-filt-r-fluid-flex-natural-matte-longwear-foundation--446n-446n",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--pro-filt-r-fluid-flex-natural-matte-longwear-foundation",
+   "shade_name": "446N",
+   "hex_swatch": "#a16944",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/products/pro-filtr-fluid-flex-natural-matte-longwear-foundation-386w"
+  },
+  {
+   "shade_id": "fenty-beauty--pro-filt-r-fluid-flex-natural-matte-longwear-foundation--456w-456w",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--pro-filt-r-fluid-flex-natural-matte-longwear-foundation",
+   "shade_name": "456W",
+   "hex_swatch": "#9f653c",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/products/pro-filtr-fluid-flex-natural-matte-longwear-foundation-386w"
+  },
+  {
+   "shade_id": "fenty-beauty--pro-filt-r-fluid-flex-natural-matte-longwear-foundation--476n-476n",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--pro-filt-r-fluid-flex-natural-matte-longwear-foundation",
+   "shade_name": "476N",
+   "hex_swatch": "#98613a",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/products/pro-filtr-fluid-flex-natural-matte-longwear-foundation-386w"
+  },
+  {
+   "shade_id": "fenty-beauty--pro-filt-r-fluid-flex-natural-matte-longwear-foundation--486w-486w",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--pro-filt-r-fluid-flex-natural-matte-longwear-foundation",
+   "shade_name": "486W",
+   "hex_swatch": "#955c39",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/products/pro-filtr-fluid-flex-natural-matte-longwear-foundation-386w"
+  },
+  {
+   "shade_id": "fenty-beauty--pro-filt-r-fluid-flex-natural-matte-longwear-foundation--496w-496w",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--pro-filt-r-fluid-flex-natural-matte-longwear-foundation",
+   "shade_name": "496W",
+   "hex_swatch": "#8e5732",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/products/pro-filtr-fluid-flex-natural-matte-longwear-foundation-386w"
+  },
+  {
+   "shade_id": "fenty-beauty--pro-filt-r-fluid-flex-natural-matte-longwear-foundation--506w-506w",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--pro-filt-r-fluid-flex-natural-matte-longwear-foundation",
+   "shade_name": "506W",
+   "hex_swatch": "#864e2b",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/products/pro-filtr-fluid-flex-natural-matte-longwear-foundation-386w"
+  },
+  {
+   "shade_id": "fenty-beauty--pro-filt-r-fluid-flex-natural-matte-longwear-foundation--516w-516w",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--pro-filt-r-fluid-flex-natural-matte-longwear-foundation",
+   "shade_name": "516W",
+   "hex_swatch": "#784728",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/products/pro-filtr-fluid-flex-natural-matte-longwear-foundation-386w"
+  },
+  {
+   "shade_id": "fenty-beauty--pro-filt-r-fluid-flex-natural-matte-longwear-foundation--526n-526n",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--pro-filt-r-fluid-flex-natural-matte-longwear-foundation",
+   "shade_name": "526N",
+   "hex_swatch": "#7e4829",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/products/pro-filtr-fluid-flex-natural-matte-longwear-foundation-386w"
+  },
+  {
+   "shade_id": "fenty-beauty--pro-filt-r-fluid-flex-natural-matte-longwear-foundation--536w-536w",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--pro-filt-r-fluid-flex-natural-matte-longwear-foundation",
+   "shade_name": "536W",
+   "hex_swatch": "#7c4d2d",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/products/pro-filtr-fluid-flex-natural-matte-longwear-foundation-386w"
+  },
+  {
+   "shade_id": "fenty-beauty--pro-filt-r-fluid-flex-natural-matte-longwear-foundation--546n-546n",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--pro-filt-r-fluid-flex-natural-matte-longwear-foundation",
+   "shade_name": "546N",
+   "hex_swatch": "#7a4b32",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/products/pro-filtr-fluid-flex-natural-matte-longwear-foundation-386w"
+  },
+  {
+   "shade_id": "fenty-beauty--pro-filt-r-fluid-flex-natural-matte-longwear-foundation--556n-556n",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--pro-filt-r-fluid-flex-natural-matte-longwear-foundation",
+   "shade_name": "556N",
+   "hex_swatch": "#663b25",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/products/pro-filtr-fluid-flex-natural-matte-longwear-foundation-386w"
+  },
+  {
+   "shade_id": "fenty-beauty--pro-filt-r-fluid-flex-natural-matte-longwear-foundation--566n-566n",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--pro-filt-r-fluid-flex-natural-matte-longwear-foundation",
+   "shade_name": "566N",
+   "hex_swatch": "#573322",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/products/pro-filtr-fluid-flex-natural-matte-longwear-foundation-386w"
+  },
+  {
+   "shade_id": "fenty-beauty--pro-filt-r-fluid-flex-natural-matte-longwear-foundation--576w-576w",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--pro-filt-r-fluid-flex-natural-matte-longwear-foundation",
+   "shade_name": "576W",
+   "hex_swatch": "#533221",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/products/pro-filtr-fluid-flex-natural-matte-longwear-foundation-386w"
+  },
+  {
+   "shade_id": "fenty-beauty--pro-filt-r-fluid-flex-natural-matte-longwear-foundation--586w-586w",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--pro-filt-r-fluid-flex-natural-matte-longwear-foundation",
+   "shade_name": "586W",
+   "hex_swatch": "#523122",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/products/pro-filtr-fluid-flex-natural-matte-longwear-foundation-386w"
+  },
+  {
+   "shade_id": "fenty-beauty--pro-filt-r-fluid-flex-natural-matte-longwear-foundation--596n-596n",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--pro-filt-r-fluid-flex-natural-matte-longwear-foundation",
+   "shade_name": "596N",
+   "hex_swatch": "#3f210d",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/products/pro-filtr-fluid-flex-natural-matte-longwear-foundation-386w"
+  },
+  {
+   "shade_id": "fenty-beauty--pro-filt-r-soft-matte-longwear-foundation--100-100",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--pro-filt-r-soft-matte-longwear-foundation",
+   "shade_name": "#100",
+   "hex_swatch": "#fdcfad",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/en-my/products/pro-filtr-soft-matte-longwear-foundation-420"
+  },
+  {
+   "shade_id": "fenty-beauty--pro-filt-r-soft-matte-longwear-foundation--110-110",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--pro-filt-r-soft-matte-longwear-foundation",
+   "shade_name": "#110",
+   "hex_swatch": "#fdd1b0",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/en-my/products/pro-filtr-soft-matte-longwear-foundation-420"
+  },
+  {
+   "shade_id": "fenty-beauty--pro-filt-r-soft-matte-longwear-foundation--120-120",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--pro-filt-r-soft-matte-longwear-foundation",
+   "shade_name": "#120",
+   "hex_swatch": "#fdd4b3",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/en-my/products/pro-filtr-soft-matte-longwear-foundation-420"
+  },
+  {
+   "shade_id": "fenty-beauty--pro-filt-r-soft-matte-longwear-foundation--125-125",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--pro-filt-r-soft-matte-longwear-foundation",
+   "shade_name": "#125",
+   "hex_swatch": "#e3c2a0",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/en-my/products/pro-filtr-soft-matte-longwear-foundation-420"
+  },
+  {
+   "shade_id": "fenty-beauty--pro-filt-r-soft-matte-longwear-foundation--130-130",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--pro-filt-r-soft-matte-longwear-foundation",
+   "shade_name": "#130",
+   "hex_swatch": "#ebc08c",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/en-my/products/pro-filtr-soft-matte-longwear-foundation-420"
+  },
+  {
+   "shade_id": "fenty-beauty--pro-filt-r-soft-matte-longwear-foundation--140-140",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--pro-filt-r-soft-matte-longwear-foundation",
+   "shade_name": "#140",
+   "hex_swatch": "#e2b681",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/en-my/products/pro-filtr-soft-matte-longwear-foundation-420"
+  },
+  {
+   "shade_id": "fenty-beauty--pro-filt-r-soft-matte-longwear-foundation--150-150",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--pro-filt-r-soft-matte-longwear-foundation",
+   "shade_name": "#150",
+   "hex_swatch": "#d7a880",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/en-my/products/pro-filtr-soft-matte-longwear-foundation-420"
+  },
+  {
+   "shade_id": "fenty-beauty--pro-filt-r-soft-matte-longwear-foundation--160-160",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--pro-filt-r-soft-matte-longwear-foundation",
+   "shade_name": "#160",
+   "hex_swatch": "#e9ac85",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/en-my/products/pro-filtr-soft-matte-longwear-foundation-420"
+  },
+  {
+   "shade_id": "fenty-beauty--pro-filt-r-soft-matte-longwear-foundation--170-170",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--pro-filt-r-soft-matte-longwear-foundation",
+   "shade_name": "#170",
+   "hex_swatch": "#e0ab87",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/en-my/products/pro-filtr-soft-matte-longwear-foundation-420"
+  },
+  {
+   "shade_id": "fenty-beauty--pro-filt-r-soft-matte-longwear-foundation--175-175",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--pro-filt-r-soft-matte-longwear-foundation",
+   "shade_name": "#175",
+   "hex_swatch": "#dcb38c",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/en-my/products/pro-filtr-soft-matte-longwear-foundation-420"
+  },
+  {
+   "shade_id": "fenty-beauty--pro-filt-r-soft-matte-longwear-foundation--185-185",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--pro-filt-r-soft-matte-longwear-foundation",
+   "shade_name": "#185",
+   "hex_swatch": "#fcd6b3",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/en-my/products/pro-filtr-soft-matte-longwear-foundation-420"
+  },
+  {
+   "shade_id": "fenty-beauty--pro-filt-r-soft-matte-longwear-foundation--190-190",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--pro-filt-r-soft-matte-longwear-foundation",
+   "shade_name": "#190",
+   "hex_swatch": "#e0ad7f",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/en-my/products/pro-filtr-soft-matte-longwear-foundation-420"
+  },
+  {
+   "shade_id": "fenty-beauty--pro-filt-r-soft-matte-longwear-foundation--200-200",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--pro-filt-r-soft-matte-longwear-foundation",
+   "shade_name": "#200",
+   "hex_swatch": "#e3ac7f",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/en-my/products/pro-filtr-soft-matte-longwear-foundation-420"
+  },
+  {
+   "shade_id": "fenty-beauty--pro-filt-r-soft-matte-longwear-foundation--210-210",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--pro-filt-r-soft-matte-longwear-foundation",
+   "shade_name": "#210",
+   "hex_swatch": "#f0b98f",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/en-my/products/pro-filtr-soft-matte-longwear-foundation-420"
+  },
+  {
+   "shade_id": "fenty-beauty--pro-filt-r-soft-matte-longwear-foundation--220-220",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--pro-filt-r-soft-matte-longwear-foundation",
+   "shade_name": "#220",
+   "hex_swatch": "#dba47b",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/en-my/products/pro-filtr-soft-matte-longwear-foundation-420"
+  },
+  {
+   "shade_id": "fenty-beauty--pro-filt-r-soft-matte-longwear-foundation--225-225",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--pro-filt-r-soft-matte-longwear-foundation",
+   "shade_name": "#225",
+   "hex_swatch": "#e4b685",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/en-my/products/pro-filtr-soft-matte-longwear-foundation-420"
+  },
+  {
+   "shade_id": "fenty-beauty--pro-filt-r-soft-matte-longwear-foundation--230-230",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--pro-filt-r-soft-matte-longwear-foundation",
+   "shade_name": "#230",
+   "hex_swatch": "#dba47e",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/en-my/products/pro-filtr-soft-matte-longwear-foundation-420"
+  },
+  {
+   "shade_id": "fenty-beauty--pro-filt-r-soft-matte-longwear-foundation--235-235",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--pro-filt-r-soft-matte-longwear-foundation",
+   "shade_name": "#235",
+   "hex_swatch": "#e9ac66",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/en-my/products/pro-filtr-soft-matte-longwear-foundation-420"
+  },
+  {
+   "shade_id": "fenty-beauty--pro-filt-r-soft-matte-longwear-foundation--240-240",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--pro-filt-r-soft-matte-longwear-foundation",
+   "shade_name": "#240",
+   "hex_swatch": "#d3a076",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/en-my/products/pro-filtr-soft-matte-longwear-foundation-420"
+  },
+  {
+   "shade_id": "fenty-beauty--pro-filt-r-soft-matte-longwear-foundation--250-250",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--pro-filt-r-soft-matte-longwear-foundation",
+   "shade_name": "#250",
+   "hex_swatch": "#d99960",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/en-my/products/pro-filtr-soft-matte-longwear-foundation-420"
+  },
+  {
+   "shade_id": "fenty-beauty--pro-filt-r-soft-matte-longwear-foundation--260-260",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--pro-filt-r-soft-matte-longwear-foundation",
+   "shade_name": "#260",
+   "hex_swatch": "#d6a07b",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/en-my/products/pro-filtr-soft-matte-longwear-foundation-420"
+  },
+  {
+   "shade_id": "fenty-beauty--pro-filt-r-soft-matte-longwear-foundation--265-265",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--pro-filt-r-soft-matte-longwear-foundation",
+   "shade_name": "#265",
+   "hex_swatch": "#d4a87a",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/en-my/products/pro-filtr-soft-matte-longwear-foundation-420"
+  },
+  {
+   "shade_id": "fenty-beauty--pro-filt-r-soft-matte-longwear-foundation--280-280",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--pro-filt-r-soft-matte-longwear-foundation",
+   "shade_name": "#280",
+   "hex_swatch": "#c88759",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/en-my/products/pro-filtr-soft-matte-longwear-foundation-420"
+  },
+  {
+   "shade_id": "fenty-beauty--pro-filt-r-soft-matte-longwear-foundation--290-290",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--pro-filt-r-soft-matte-longwear-foundation",
+   "shade_name": "#290",
+   "hex_swatch": "#c88859",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/en-my/products/pro-filtr-soft-matte-longwear-foundation-420"
+  },
+  {
+   "shade_id": "fenty-beauty--pro-filt-r-soft-matte-longwear-foundation--295-295",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--pro-filt-r-soft-matte-longwear-foundation",
+   "shade_name": "#295",
+   "hex_swatch": "#d8a271",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/en-my/products/pro-filtr-soft-matte-longwear-foundation-420"
+  },
+  {
+   "shade_id": "fenty-beauty--pro-filt-r-soft-matte-longwear-foundation--300-300",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--pro-filt-r-soft-matte-longwear-foundation",
+   "shade_name": "#300",
+   "hex_swatch": "#c89163",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/en-my/products/pro-filtr-soft-matte-longwear-foundation-420"
+  },
+  {
+   "shade_id": "fenty-beauty--pro-filt-r-soft-matte-longwear-foundation--310-310",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--pro-filt-r-soft-matte-longwear-foundation",
+   "shade_name": "#310",
+   "hex_swatch": "#d1915f",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/en-my/products/pro-filtr-soft-matte-longwear-foundation-420"
+  },
+  {
+   "shade_id": "fenty-beauty--pro-filt-r-soft-matte-longwear-foundation--315-315",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--pro-filt-r-soft-matte-longwear-foundation",
+   "shade_name": "#315",
+   "hex_swatch": "#d79c64",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/en-my/products/pro-filtr-soft-matte-longwear-foundation-420"
+  },
+  {
+   "shade_id": "fenty-beauty--pro-filt-r-soft-matte-longwear-foundation--330-330",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--pro-filt-r-soft-matte-longwear-foundation",
+   "shade_name": "#330",
+   "hex_swatch": "#d2955e",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/en-my/products/pro-filtr-soft-matte-longwear-foundation-420"
+  },
+  {
+   "shade_id": "fenty-beauty--pro-filt-r-soft-matte-longwear-foundation--335-335",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--pro-filt-r-soft-matte-longwear-foundation",
+   "shade_name": "#335",
+   "hex_swatch": "#c08650",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/en-my/products/pro-filtr-soft-matte-longwear-foundation-420"
+  },
+  {
+   "shade_id": "fenty-beauty--pro-filt-r-soft-matte-longwear-foundation--345-345",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--pro-filt-r-soft-matte-longwear-foundation",
+   "shade_name": "#345",
+   "hex_swatch": "#c88e51",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/en-my/products/pro-filtr-soft-matte-longwear-foundation-420"
+  },
+  {
+   "shade_id": "fenty-beauty--pro-filt-r-soft-matte-longwear-foundation--350-350",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--pro-filt-r-soft-matte-longwear-foundation",
+   "shade_name": "#350",
+   "hex_swatch": "#b77b45",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/en-my/products/pro-filtr-soft-matte-longwear-foundation-420"
+  },
+  {
+   "shade_id": "fenty-beauty--pro-filt-r-soft-matte-longwear-foundation--360-360",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--pro-filt-r-soft-matte-longwear-foundation",
+   "shade_name": "#360",
+   "hex_swatch": "#af7946",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/en-my/products/pro-filtr-soft-matte-longwear-foundation-420"
+  },
+  {
+   "shade_id": "fenty-beauty--pro-filt-r-soft-matte-longwear-foundation--370-370",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--pro-filt-r-soft-matte-longwear-foundation",
+   "shade_name": "#370",
+   "hex_swatch": "#c58462",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/en-my/products/pro-filtr-soft-matte-longwear-foundation-420"
+  },
+  {
+   "shade_id": "fenty-beauty--pro-filt-r-soft-matte-longwear-foundation--385-385",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--pro-filt-r-soft-matte-longwear-foundation",
+   "shade_name": "#385",
+   "hex_swatch": "#b57a39",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/en-my/products/pro-filtr-soft-matte-longwear-foundation-420"
+  },
+  {
+   "shade_id": "fenty-beauty--pro-filt-r-soft-matte-longwear-foundation--390-390",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--pro-filt-r-soft-matte-longwear-foundation",
+   "shade_name": "#390",
+   "hex_swatch": "#a6693d",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/en-my/products/pro-filtr-soft-matte-longwear-foundation-420"
+  },
+  {
+   "shade_id": "fenty-beauty--pro-filt-r-soft-matte-longwear-foundation--400-400",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--pro-filt-r-soft-matte-longwear-foundation",
+   "shade_name": "#400",
+   "hex_swatch": "#a35c28",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/en-my/products/pro-filtr-soft-matte-longwear-foundation-420"
+  },
+  {
+   "shade_id": "fenty-beauty--pro-filt-r-soft-matte-longwear-foundation--410-410",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--pro-filt-r-soft-matte-longwear-foundation",
+   "shade_name": "#410",
+   "hex_swatch": "#a56031",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/en-my/products/pro-filtr-soft-matte-longwear-foundation-420"
+  },
+  {
+   "shade_id": "fenty-beauty--pro-filt-r-soft-matte-longwear-foundation--420-420",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--pro-filt-r-soft-matte-longwear-foundation",
+   "shade_name": "#420",
+   "hex_swatch": "#b3733d",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/en-my/products/pro-filtr-soft-matte-longwear-foundation-420"
+  },
+  {
+   "shade_id": "fenty-beauty--pro-filt-r-soft-matte-longwear-foundation--425-425",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--pro-filt-r-soft-matte-longwear-foundation",
+   "shade_name": "#425",
+   "hex_swatch": "#a0603a",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/en-my/products/pro-filtr-soft-matte-longwear-foundation-420"
+  },
+  {
+   "shade_id": "fenty-beauty--pro-filt-r-soft-matte-longwear-foundation--430-430",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--pro-filt-r-soft-matte-longwear-foundation",
+   "shade_name": "#430",
+   "hex_swatch": "#8a522d",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/en-my/products/pro-filtr-soft-matte-longwear-foundation-420"
+  },
+  {
+   "shade_id": "fenty-beauty--pro-filt-r-soft-matte-longwear-foundation--440-440",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--pro-filt-r-soft-matte-longwear-foundation",
+   "shade_name": "#440",
+   "hex_swatch": "#9b582b",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/en-my/products/pro-filtr-soft-matte-longwear-foundation-420"
+  },
+  {
+   "shade_id": "fenty-beauty--pro-filt-r-soft-matte-longwear-foundation--445-445",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--pro-filt-r-soft-matte-longwear-foundation",
+   "shade_name": "#445",
+   "hex_swatch": "#8f5825",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/en-my/products/pro-filtr-soft-matte-longwear-foundation-420"
+  },
+  {
+   "shade_id": "fenty-beauty--pro-filt-r-soft-matte-longwear-foundation--450-450",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--pro-filt-r-soft-matte-longwear-foundation",
+   "shade_name": "#450",
+   "hex_swatch": "#875430",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/en-my/products/pro-filtr-soft-matte-longwear-foundation-420"
+  },
+  {
+   "shade_id": "fenty-beauty--pro-filt-r-soft-matte-longwear-foundation--470-470",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--pro-filt-r-soft-matte-longwear-foundation",
+   "shade_name": "#470",
+   "hex_swatch": "#764328",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/en-my/products/pro-filtr-soft-matte-longwear-foundation-420"
+  },
+  {
+   "shade_id": "fenty-beauty--pro-filt-r-soft-matte-longwear-foundation--480-480",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--pro-filt-r-soft-matte-longwear-foundation",
+   "shade_name": "#480",
+   "hex_swatch": "#6c3d24",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/en-my/products/pro-filtr-soft-matte-longwear-foundation-420"
+  },
+  {
+   "shade_id": "fenty-beauty--pro-filt-r-soft-matte-longwear-foundation--485-485",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--pro-filt-r-soft-matte-longwear-foundation",
+   "shade_name": "#485",
+   "hex_swatch": "#5c2c1c",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/en-my/products/pro-filtr-soft-matte-longwear-foundation-420"
+  },
+  {
+   "shade_id": "fenty-beauty--pro-filt-r-soft-matte-longwear-foundation--490-490",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--pro-filt-r-soft-matte-longwear-foundation",
+   "shade_name": "#490",
+   "hex_swatch": "#64371b",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/en-my/products/pro-filtr-soft-matte-longwear-foundation-420"
+  },
+  {
+   "shade_id": "fenty-beauty--pro-filt-r-soft-matte-longwear-foundation--495-495",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--pro-filt-r-soft-matte-longwear-foundation",
+   "shade_name": "#495",
+   "hex_swatch": "#572b18",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/en-my/products/pro-filtr-soft-matte-longwear-foundation-420"
+  },
+  {
+   "shade_id": "fenty-beauty--pro-filt-r-soft-matte-longwear-foundation--498-498",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--pro-filt-r-soft-matte-longwear-foundation",
+   "shade_name": "#498",
+   "hex_swatch": "#42302a",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/en-my/products/pro-filtr-soft-matte-longwear-foundation-420"
+  },
+  {
+   "shade_id": "fenty-beauty--soft-lit-naturally-luminous-longwear-foundation--100-100",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--soft-lit-naturally-luminous-longwear-foundation",
+   "shade_name": "#100",
+   "hex_swatch": "#eeded0",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/products/softlit-naturally-luminous-longwear-foundation-420"
+  },
+  {
+   "shade_id": "fenty-beauty--soft-lit-naturally-luminous-longwear-foundation--110-110",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--soft-lit-naturally-luminous-longwear-foundation",
+   "shade_name": "#110",
+   "hex_swatch": "#f5e4d3",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/products/softlit-naturally-luminous-longwear-foundation-420"
+  },
+  {
+   "shade_id": "fenty-beauty--soft-lit-naturally-luminous-longwear-foundation--120-120",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--soft-lit-naturally-luminous-longwear-foundation",
+   "shade_name": "#120",
+   "hex_swatch": "#f2e1d8",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/products/softlit-naturally-luminous-longwear-foundation-420"
+  },
+  {
+   "shade_id": "fenty-beauty--soft-lit-naturally-luminous-longwear-foundation--125-125",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--soft-lit-naturally-luminous-longwear-foundation",
+   "shade_name": "#125",
+   "hex_swatch": "#f2e1d8",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/products/softlit-naturally-luminous-longwear-foundation-420"
+  },
+  {
+   "shade_id": "fenty-beauty--soft-lit-naturally-luminous-longwear-foundation--130-130",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--soft-lit-naturally-luminous-longwear-foundation",
+   "shade_name": "#130",
+   "hex_swatch": "#efddca",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/products/softlit-naturally-luminous-longwear-foundation-420"
+  },
+  {
+   "shade_id": "fenty-beauty--soft-lit-naturally-luminous-longwear-foundation--140-140",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--soft-lit-naturally-luminous-longwear-foundation",
+   "shade_name": "#140",
+   "hex_swatch": "#f2d9c7",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/products/softlit-naturally-luminous-longwear-foundation-420"
+  },
+  {
+   "shade_id": "fenty-beauty--soft-lit-naturally-luminous-longwear-foundation--150-150",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--soft-lit-naturally-luminous-longwear-foundation",
+   "shade_name": "#150",
+   "hex_swatch": "#f7e0cd",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/products/softlit-naturally-luminous-longwear-foundation-420"
+  },
+  {
+   "shade_id": "fenty-beauty--soft-lit-naturally-luminous-longwear-foundation--160-160",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--soft-lit-naturally-luminous-longwear-foundation",
+   "shade_name": "#160",
+   "hex_swatch": "#efd8c4",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/products/softlit-naturally-luminous-longwear-foundation-420"
+  },
+  {
+   "shade_id": "fenty-beauty--soft-lit-naturally-luminous-longwear-foundation--170-170",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--soft-lit-naturally-luminous-longwear-foundation",
+   "shade_name": "#170",
+   "hex_swatch": "#ecd6c5",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/products/softlit-naturally-luminous-longwear-foundation-420"
+  },
+  {
+   "shade_id": "fenty-beauty--soft-lit-naturally-luminous-longwear-foundation--175-175",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--soft-lit-naturally-luminous-longwear-foundation",
+   "shade_name": "#175",
+   "hex_swatch": "#e5c9aa",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/products/softlit-naturally-luminous-longwear-foundation-420"
+  },
+  {
+   "shade_id": "fenty-beauty--soft-lit-naturally-luminous-longwear-foundation--185-185",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--soft-lit-naturally-luminous-longwear-foundation",
+   "shade_name": "#185",
+   "hex_swatch": "#efd7c0",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/products/softlit-naturally-luminous-longwear-foundation-420"
+  },
+  {
+   "shade_id": "fenty-beauty--soft-lit-naturally-luminous-longwear-foundation--190-190",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--soft-lit-naturally-luminous-longwear-foundation",
+   "shade_name": "#190",
+   "hex_swatch": "#e1c3b4",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/products/softlit-naturally-luminous-longwear-foundation-420"
+  },
+  {
+   "shade_id": "fenty-beauty--soft-lit-naturally-luminous-longwear-foundation--200-200",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--soft-lit-naturally-luminous-longwear-foundation",
+   "shade_name": "#200",
+   "hex_swatch": "#e2c8af",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/products/softlit-naturally-luminous-longwear-foundation-420"
+  },
+  {
+   "shade_id": "fenty-beauty--soft-lit-naturally-luminous-longwear-foundation--210-210",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--soft-lit-naturally-luminous-longwear-foundation",
+   "shade_name": "#210",
+   "hex_swatch": "#e4cbac",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/products/softlit-naturally-luminous-longwear-foundation-420"
+  },
+  {
+   "shade_id": "fenty-beauty--soft-lit-naturally-luminous-longwear-foundation--220-220",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--soft-lit-naturally-luminous-longwear-foundation",
+   "shade_name": "#220",
+   "hex_swatch": "#dbbb9c",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/products/softlit-naturally-luminous-longwear-foundation-420"
+  },
+  {
+   "shade_id": "fenty-beauty--soft-lit-naturally-luminous-longwear-foundation--225-225",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--soft-lit-naturally-luminous-longwear-foundation",
+   "shade_name": "#225",
+   "hex_swatch": "#f1cbb1",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/products/softlit-naturally-luminous-longwear-foundation-420"
+  },
+  {
+   "shade_id": "fenty-beauty--soft-lit-naturally-luminous-longwear-foundation--230-230",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--soft-lit-naturally-luminous-longwear-foundation",
+   "shade_name": "#230",
+   "hex_swatch": "#e7caa6",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/products/softlit-naturally-luminous-longwear-foundation-420"
+  },
+  {
+   "shade_id": "fenty-beauty--soft-lit-naturally-luminous-longwear-foundation--235-235",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--soft-lit-naturally-luminous-longwear-foundation",
+   "shade_name": "#235",
+   "hex_swatch": "#e0c099",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/products/softlit-naturally-luminous-longwear-foundation-420"
+  },
+  {
+   "shade_id": "fenty-beauty--soft-lit-naturally-luminous-longwear-foundation--240-240",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--soft-lit-naturally-luminous-longwear-foundation",
+   "shade_name": "#240",
+   "hex_swatch": "#d6bca3",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/products/softlit-naturally-luminous-longwear-foundation-420"
+  },
+  {
+   "shade_id": "fenty-beauty--soft-lit-naturally-luminous-longwear-foundation--250-250",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--soft-lit-naturally-luminous-longwear-foundation",
+   "shade_name": "#250",
+   "hex_swatch": "#ddba9a",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/products/softlit-naturally-luminous-longwear-foundation-420"
+  },
+  {
+   "shade_id": "fenty-beauty--soft-lit-naturally-luminous-longwear-foundation--260-260",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--soft-lit-naturally-luminous-longwear-foundation",
+   "shade_name": "#260",
+   "hex_swatch": "#d6ac8f",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/products/softlit-naturally-luminous-longwear-foundation-420"
+  },
+  {
+   "shade_id": "fenty-beauty--soft-lit-naturally-luminous-longwear-foundation--265-265",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--soft-lit-naturally-luminous-longwear-foundation",
+   "shade_name": "#265",
+   "hex_swatch": "#d2ae8e",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/products/softlit-naturally-luminous-longwear-foundation-420"
+  },
+  {
+   "shade_id": "fenty-beauty--soft-lit-naturally-luminous-longwear-foundation--280-280",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--soft-lit-naturally-luminous-longwear-foundation",
+   "shade_name": "#280",
+   "hex_swatch": "#d6b99f",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/products/softlit-naturally-luminous-longwear-foundation-420"
+  },
+  {
+   "shade_id": "fenty-beauty--soft-lit-naturally-luminous-longwear-foundation--290-290",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--soft-lit-naturally-luminous-longwear-foundation",
+   "shade_name": "#290",
+   "hex_swatch": "#dab089",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/products/softlit-naturally-luminous-longwear-foundation-420"
+  },
+  {
+   "shade_id": "fenty-beauty--soft-lit-naturally-luminous-longwear-foundation--295-295",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--soft-lit-naturally-luminous-longwear-foundation",
+   "shade_name": "#295",
+   "hex_swatch": "#cba888",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/products/softlit-naturally-luminous-longwear-foundation-420"
+  },
+  {
+   "shade_id": "fenty-beauty--soft-lit-naturally-luminous-longwear-foundation--300-300",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--soft-lit-naturally-luminous-longwear-foundation",
+   "shade_name": "#300",
+   "hex_swatch": "#bd9269",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/products/softlit-naturally-luminous-longwear-foundation-420"
+  },
+  {
+   "shade_id": "fenty-beauty--soft-lit-naturally-luminous-longwear-foundation--310-310",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--soft-lit-naturally-luminous-longwear-foundation",
+   "shade_name": "#310",
+   "hex_swatch": "#b68e61",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/products/softlit-naturally-luminous-longwear-foundation-420"
+  },
+  {
+   "shade_id": "fenty-beauty--soft-lit-naturally-luminous-longwear-foundation--315-315",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--soft-lit-naturally-luminous-longwear-foundation",
+   "shade_name": "#315",
+   "hex_swatch": "#cfa570",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/products/softlit-naturally-luminous-longwear-foundation-420"
+  },
+  {
+   "shade_id": "fenty-beauty--soft-lit-naturally-luminous-longwear-foundation--330-330",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--soft-lit-naturally-luminous-longwear-foundation",
+   "shade_name": "#330",
+   "hex_swatch": "#ba9263",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/products/softlit-naturally-luminous-longwear-foundation-420"
+  },
+  {
+   "shade_id": "fenty-beauty--soft-lit-naturally-luminous-longwear-foundation--335-335",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--soft-lit-naturally-luminous-longwear-foundation",
+   "shade_name": "#335",
+   "hex_swatch": "#bc9363",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/products/softlit-naturally-luminous-longwear-foundation-420"
+  },
+  {
+   "shade_id": "fenty-beauty--soft-lit-naturally-luminous-longwear-foundation--345-345",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--soft-lit-naturally-luminous-longwear-foundation",
+   "shade_name": "#345",
+   "hex_swatch": "#c88e51",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/products/softlit-naturally-luminous-longwear-foundation-420"
+  },
+  {
+   "shade_id": "fenty-beauty--soft-lit-naturally-luminous-longwear-foundation--350-350",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--soft-lit-naturally-luminous-longwear-foundation",
+   "shade_name": "#350",
+   "hex_swatch": "#b77b45",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/products/softlit-naturally-luminous-longwear-foundation-420"
+  },
+  {
+   "shade_id": "fenty-beauty--soft-lit-naturally-luminous-longwear-foundation--360-360",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--soft-lit-naturally-luminous-longwear-foundation",
+   "shade_name": "#360",
+   "hex_swatch": "#c4a178",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/products/softlit-naturally-luminous-longwear-foundation-420"
+  },
+  {
+   "shade_id": "fenty-beauty--soft-lit-naturally-luminous-longwear-foundation--370-370",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--soft-lit-naturally-luminous-longwear-foundation",
+   "shade_name": "#370",
+   "hex_swatch": "#b28d63",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/products/softlit-naturally-luminous-longwear-foundation-420"
+  },
+  {
+   "shade_id": "fenty-beauty--soft-lit-naturally-luminous-longwear-foundation--385-385",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--soft-lit-naturally-luminous-longwear-foundation",
+   "shade_name": "#385",
+   "hex_swatch": "#a78864",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/products/softlit-naturally-luminous-longwear-foundation-420"
+  },
+  {
+   "shade_id": "fenty-beauty--soft-lit-naturally-luminous-longwear-foundation--390-390",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--soft-lit-naturally-luminous-longwear-foundation",
+   "shade_name": "#390",
+   "hex_swatch": "#b88d63",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/products/softlit-naturally-luminous-longwear-foundation-420"
+  },
+  {
+   "shade_id": "fenty-beauty--soft-lit-naturally-luminous-longwear-foundation--400-400",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--soft-lit-naturally-luminous-longwear-foundation",
+   "shade_name": "#400",
+   "hex_swatch": "#a87c56",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/products/softlit-naturally-luminous-longwear-foundation-420"
+  },
+  {
+   "shade_id": "fenty-beauty--soft-lit-naturally-luminous-longwear-foundation--410-410",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--soft-lit-naturally-luminous-longwear-foundation",
+   "shade_name": "#410",
+   "hex_swatch": "#a67d55",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/products/softlit-naturally-luminous-longwear-foundation-420"
+  },
+  {
+   "shade_id": "fenty-beauty--soft-lit-naturally-luminous-longwear-foundation--420-420",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--soft-lit-naturally-luminous-longwear-foundation",
+   "shade_name": "#420",
+   "hex_swatch": "#a6754c",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/products/softlit-naturally-luminous-longwear-foundation-420"
+  },
+  {
+   "shade_id": "fenty-beauty--soft-lit-naturally-luminous-longwear-foundation--425-425",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--soft-lit-naturally-luminous-longwear-foundation",
+   "shade_name": "#425",
+   "hex_swatch": "#9f6b47",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/products/softlit-naturally-luminous-longwear-foundation-420"
+  },
+  {
+   "shade_id": "fenty-beauty--soft-lit-naturally-luminous-longwear-foundation--430-430",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--soft-lit-naturally-luminous-longwear-foundation",
+   "shade_name": "#430",
+   "hex_swatch": "#977254",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/products/softlit-naturally-luminous-longwear-foundation-420"
+  },
+  {
+   "shade_id": "fenty-beauty--soft-lit-naturally-luminous-longwear-foundation--440-440",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--soft-lit-naturally-luminous-longwear-foundation",
+   "shade_name": "#440",
+   "hex_swatch": "#9a5e28",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/products/softlit-naturally-luminous-longwear-foundation-420"
+  },
+  {
+   "shade_id": "fenty-beauty--soft-lit-naturally-luminous-longwear-foundation--445-445",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--soft-lit-naturally-luminous-longwear-foundation",
+   "shade_name": "#445",
+   "hex_swatch": "#856244",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/products/softlit-naturally-luminous-longwear-foundation-420"
+  },
+  {
+   "shade_id": "fenty-beauty--soft-lit-naturally-luminous-longwear-foundation--450-450",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--soft-lit-naturally-luminous-longwear-foundation",
+   "shade_name": "#450",
+   "hex_swatch": "#885d42",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/products/softlit-naturally-luminous-longwear-foundation-420"
+  },
+  {
+   "shade_id": "fenty-beauty--soft-lit-naturally-luminous-longwear-foundation--470-470",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--soft-lit-naturally-luminous-longwear-foundation",
+   "shade_name": "#470",
+   "hex_swatch": "#71492f",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/products/softlit-naturally-luminous-longwear-foundation-420"
+  },
+  {
+   "shade_id": "fenty-beauty--soft-lit-naturally-luminous-longwear-foundation--480-480",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--soft-lit-naturally-luminous-longwear-foundation",
+   "shade_name": "#480",
+   "hex_swatch": "#6f4830",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/products/softlit-naturally-luminous-longwear-foundation-420"
+  },
+  {
+   "shade_id": "fenty-beauty--soft-lit-naturally-luminous-longwear-foundation--485-485",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--soft-lit-naturally-luminous-longwear-foundation",
+   "shade_name": "#485",
+   "hex_swatch": "#6f4830",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/products/softlit-naturally-luminous-longwear-foundation-420"
+  },
+  {
+   "shade_id": "fenty-beauty--soft-lit-naturally-luminous-longwear-foundation--490-490",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--soft-lit-naturally-luminous-longwear-foundation",
+   "shade_name": "#490",
+   "hex_swatch": "#50352b",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/products/softlit-naturally-luminous-longwear-foundation-420"
+  },
+  {
+   "shade_id": "fenty-beauty--soft-lit-naturally-luminous-longwear-foundation--495-495",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--soft-lit-naturally-luminous-longwear-foundation",
+   "shade_name": "#495",
+   "hex_swatch": "#52382c",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/products/softlit-naturally-luminous-longwear-foundation-420"
+  },
+  {
+   "shade_id": "fenty-beauty--soft-lit-naturally-luminous-longwear-foundation--498-498",
+   "brand_id": "fenty-beauty",
+   "product_id": "fenty-beauty--soft-lit-naturally-luminous-longwear-foundation",
+   "shade_name": "#498",
+   "hex_swatch": "#42302a",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://fentybeauty.com/products/softlit-naturally-luminous-longwear-foundation-420"
+  },
+  {
+   "shade_id": "haus-labs--triclone-skin-tech-foundation--000-000-fair",
+   "brand_id": "haus-labs",
+   "product_id": "haus-labs--triclone-skin-tech-foundation",
+   "shade_name": "000 Fair",
+   "hex_swatch": "#f3eee9",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://www.hauslabs.com/products/triclone-skin-tech-foundation"
+  },
+  {
+   "shade_id": "haus-labs--triclone-skin-tech-foundation--015-015-fair",
+   "brand_id": "haus-labs",
+   "product_id": "haus-labs--triclone-skin-tech-foundation",
+   "shade_name": "015 Fair",
+   "hex_swatch": "#fdd7bc",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://www.hauslabs.com/products/triclone-skin-tech-foundation"
+  },
+  {
+   "shade_id": "haus-labs--triclone-skin-tech-foundation--030-030-fair",
+   "brand_id": "haus-labs",
+   "product_id": "haus-labs--triclone-skin-tech-foundation",
+   "shade_name": "030 Fair",
+   "hex_swatch": "#f2d4b1",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://www.hauslabs.com/products/triclone-skin-tech-foundation"
+  },
+  {
+   "shade_id": "haus-labs--triclone-skin-tech-foundation--040-040-fair",
+   "brand_id": "haus-labs",
+   "product_id": "haus-labs--triclone-skin-tech-foundation",
+   "shade_name": "040 Fair",
+   "hex_swatch": "#e6c9ac",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://www.hauslabs.com/products/triclone-skin-tech-foundation"
+  },
+  {
+   "shade_id": "haus-labs--triclone-skin-tech-foundation--050-050-fair",
+   "brand_id": "haus-labs",
+   "product_id": "haus-labs--triclone-skin-tech-foundation",
+   "shade_name": "050 Fair",
+   "hex_swatch": "#e5c5b6",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://www.hauslabs.com/products/triclone-skin-tech-foundation"
+  },
+  {
+   "shade_id": "haus-labs--triclone-skin-tech-foundation--060-060-fair",
+   "brand_id": "haus-labs",
+   "product_id": "haus-labs--triclone-skin-tech-foundation",
+   "shade_name": "060 Fair",
+   "hex_swatch": "#f4c8bb",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://www.hauslabs.com/products/triclone-skin-tech-foundation"
+  },
+  {
+   "shade_id": "haus-labs--triclone-skin-tech-foundation--070-070-fair",
+   "brand_id": "haus-labs",
+   "product_id": "haus-labs--triclone-skin-tech-foundation",
+   "shade_name": "070 Fair",
+   "hex_swatch": "#f4c7ae",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://www.hauslabs.com/products/triclone-skin-tech-foundation"
+  },
+  {
+   "shade_id": "haus-labs--triclone-skin-tech-foundation--100-100-light",
+   "brand_id": "haus-labs",
+   "product_id": "haus-labs--triclone-skin-tech-foundation",
+   "shade_name": "100 Light",
+   "hex_swatch": "#f1c8b6",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://www.hauslabs.com/products/triclone-skin-tech-foundation"
+  },
+  {
+   "shade_id": "haus-labs--triclone-skin-tech-foundation--110-110-light",
+   "brand_id": "haus-labs",
+   "product_id": "haus-labs--triclone-skin-tech-foundation",
+   "shade_name": "110 Light",
+   "hex_swatch": "#e7bca5",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://www.hauslabs.com/products/triclone-skin-tech-foundation"
+  },
+  {
+   "shade_id": "haus-labs--triclone-skin-tech-foundation--120-120-light",
+   "brand_id": "haus-labs",
+   "product_id": "haus-labs--triclone-skin-tech-foundation",
+   "shade_name": "120 Light",
+   "hex_swatch": "#eab78c",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://www.hauslabs.com/products/triclone-skin-tech-foundation"
+  },
+  {
+   "shade_id": "haus-labs--triclone-skin-tech-foundation--130-130-light",
+   "brand_id": "haus-labs",
+   "product_id": "haus-labs--triclone-skin-tech-foundation",
+   "shade_name": "130 Light",
+   "hex_swatch": "#f6c7ab",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://www.hauslabs.com/products/triclone-skin-tech-foundation"
+  },
+  {
+   "shade_id": "haus-labs--triclone-skin-tech-foundation--145-145-light",
+   "brand_id": "haus-labs",
+   "product_id": "haus-labs--triclone-skin-tech-foundation",
+   "shade_name": "145 Light",
+   "hex_swatch": "#d6a57d",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://www.hauslabs.com/products/triclone-skin-tech-foundation"
+  },
+  {
+   "shade_id": "haus-labs--triclone-skin-tech-foundation--160-160-light",
+   "brand_id": "haus-labs",
+   "product_id": "haus-labs--triclone-skin-tech-foundation",
+   "shade_name": "160 Light",
+   "hex_swatch": "#e3a78b",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://www.hauslabs.com/products/triclone-skin-tech-foundation"
+  },
+  {
+   "shade_id": "haus-labs--triclone-skin-tech-foundation--175-175-light",
+   "brand_id": "haus-labs",
+   "product_id": "haus-labs--triclone-skin-tech-foundation",
+   "shade_name": "175 Light",
+   "hex_swatch": "#dfa784",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://www.hauslabs.com/products/triclone-skin-tech-foundation"
+  },
+  {
+   "shade_id": "haus-labs--triclone-skin-tech-foundation--190-190-light",
+   "brand_id": "haus-labs",
+   "product_id": "haus-labs--triclone-skin-tech-foundation",
+   "shade_name": "190 Light",
+   "hex_swatch": "#d1a588",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://www.hauslabs.com/products/triclone-skin-tech-foundation"
+  },
+  {
+   "shade_id": "haus-labs--triclone-skin-tech-foundation--200-200-light-medium",
+   "brand_id": "haus-labs",
+   "product_id": "haus-labs--triclone-skin-tech-foundation",
+   "shade_name": "200 Light Medium",
+   "hex_swatch": "#c39784",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://www.hauslabs.com/products/triclone-skin-tech-foundation"
+  },
+  {
+   "shade_id": "haus-labs--triclone-skin-tech-foundation--210-210-light-medium",
+   "brand_id": "haus-labs",
+   "product_id": "haus-labs--triclone-skin-tech-foundation",
+   "shade_name": "210 Light Medium",
+   "hex_swatch": "#dba28a",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://www.hauslabs.com/products/triclone-skin-tech-foundation"
+  },
+  {
+   "shade_id": "haus-labs--triclone-skin-tech-foundation--220-220-light-medium",
+   "brand_id": "haus-labs",
+   "product_id": "haus-labs--triclone-skin-tech-foundation",
+   "shade_name": "220 Light Medium",
+   "hex_swatch": "#c69a85",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://www.hauslabs.com/products/triclone-skin-tech-foundation"
+  },
+  {
+   "shade_id": "haus-labs--triclone-skin-tech-foundation--230-230-light-medium",
+   "brand_id": "haus-labs",
+   "product_id": "haus-labs--triclone-skin-tech-foundation",
+   "shade_name": "230 Light Medium",
+   "hex_swatch": "#cda591",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://www.hauslabs.com/products/triclone-skin-tech-foundation"
+  },
+  {
+   "shade_id": "haus-labs--triclone-skin-tech-foundation--240-240-light-medium",
+   "brand_id": "haus-labs",
+   "product_id": "haus-labs--triclone-skin-tech-foundation",
+   "shade_name": "240 Light Medium",
+   "hex_swatch": "#cca299",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://www.hauslabs.com/products/triclone-skin-tech-foundation"
+  },
+  {
+   "shade_id": "haus-labs--triclone-skin-tech-foundation--250-250-light-medium",
+   "brand_id": "haus-labs",
+   "product_id": "haus-labs--triclone-skin-tech-foundation",
+   "shade_name": "250 Light Medium",
+   "hex_swatch": "#d4997f",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://www.hauslabs.com/products/triclone-skin-tech-foundation"
+  },
+  {
+   "shade_id": "haus-labs--triclone-skin-tech-foundation--260-260-light-medium",
+   "brand_id": "haus-labs",
+   "product_id": "haus-labs--triclone-skin-tech-foundation",
+   "shade_name": "260 Light Medium",
+   "hex_swatch": "#be946f",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://www.hauslabs.com/products/triclone-skin-tech-foundation"
+  },
+  {
+   "shade_id": "haus-labs--triclone-skin-tech-foundation--270-270-light-medium",
+   "brand_id": "haus-labs",
+   "product_id": "haus-labs--triclone-skin-tech-foundation",
+   "shade_name": "270 Light Medium",
+   "hex_swatch": "#ba8667",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://www.hauslabs.com/products/triclone-skin-tech-foundation"
+  },
+  {
+   "shade_id": "haus-labs--triclone-skin-tech-foundation--280-280-light-medium",
+   "brand_id": "haus-labs",
+   "product_id": "haus-labs--triclone-skin-tech-foundation",
+   "shade_name": "280 Light Medium",
+   "hex_swatch": "#b78972",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://www.hauslabs.com/products/triclone-skin-tech-foundation"
+  },
+  {
+   "shade_id": "haus-labs--triclone-skin-tech-foundation--300-300-medium",
+   "brand_id": "haus-labs",
+   "product_id": "haus-labs--triclone-skin-tech-foundation",
+   "shade_name": "300 Medium",
+   "hex_swatch": "#c39477",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://www.hauslabs.com/products/triclone-skin-tech-foundation"
+  },
+  {
+   "shade_id": "haus-labs--triclone-skin-tech-foundation--310-310-medium",
+   "brand_id": "haus-labs",
+   "product_id": "haus-labs--triclone-skin-tech-foundation",
+   "shade_name": "310 Medium",
+   "hex_swatch": "#c68d6d",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://www.hauslabs.com/products/triclone-skin-tech-foundation"
+  },
+  {
+   "shade_id": "haus-labs--triclone-skin-tech-foundation--325-325-medium",
+   "brand_id": "haus-labs",
+   "product_id": "haus-labs--triclone-skin-tech-foundation",
+   "shade_name": "325 Medium",
+   "hex_swatch": "#b67c64",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://www.hauslabs.com/products/triclone-skin-tech-foundation"
+  },
+  {
+   "shade_id": "haus-labs--triclone-skin-tech-foundation--330-330-medium",
+   "brand_id": "haus-labs",
+   "product_id": "haus-labs--triclone-skin-tech-foundation",
+   "shade_name": "330 Medium",
+   "hex_swatch": "#b2805f",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://www.hauslabs.com/products/triclone-skin-tech-foundation"
+  },
+  {
+   "shade_id": "haus-labs--triclone-skin-tech-foundation--340-340-medium",
+   "brand_id": "haus-labs",
+   "product_id": "haus-labs--triclone-skin-tech-foundation",
+   "shade_name": "340 Medium",
+   "hex_swatch": "#af784d",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://www.hauslabs.com/products/triclone-skin-tech-foundation"
+  },
+  {
+   "shade_id": "haus-labs--triclone-skin-tech-foundation--350-350-medium",
+   "brand_id": "haus-labs",
+   "product_id": "haus-labs--triclone-skin-tech-foundation",
+   "shade_name": "350 Medium",
+   "hex_swatch": "#a97154",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://www.hauslabs.com/products/triclone-skin-tech-foundation"
+  },
+  {
+   "shade_id": "haus-labs--triclone-skin-tech-foundation--360-360-medium",
+   "brand_id": "haus-labs",
+   "product_id": "haus-labs--triclone-skin-tech-foundation",
+   "shade_name": "360 Medium",
+   "hex_swatch": "#b17251",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://www.hauslabs.com/products/triclone-skin-tech-foundation"
+  },
+  {
+   "shade_id": "haus-labs--triclone-skin-tech-foundation--370-370-medium",
+   "brand_id": "haus-labs",
+   "product_id": "haus-labs--triclone-skin-tech-foundation",
+   "shade_name": "370 Medium",
+   "hex_swatch": "#bc7f4e",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://www.hauslabs.com/products/triclone-skin-tech-foundation"
+  },
+  {
+   "shade_id": "haus-labs--triclone-skin-tech-foundation--385-385-medium",
+   "brand_id": "haus-labs",
+   "product_id": "haus-labs--triclone-skin-tech-foundation",
+   "shade_name": "385 Medium",
+   "hex_swatch": "#996145",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://www.hauslabs.com/products/triclone-skin-tech-foundation"
+  },
+  {
+   "shade_id": "haus-labs--triclone-skin-tech-foundation--400-400-medium-deep",
+   "brand_id": "haus-labs",
+   "product_id": "haus-labs--triclone-skin-tech-foundation",
+   "shade_name": "400 Medium Deep",
+   "hex_swatch": "#99624b",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://www.hauslabs.com/products/triclone-skin-tech-foundation"
+  },
+  {
+   "shade_id": "haus-labs--triclone-skin-tech-foundation--415-415-medium-deep",
+   "brand_id": "haus-labs",
+   "product_id": "haus-labs--triclone-skin-tech-foundation",
+   "shade_name": "415 Medium Deep",
+   "hex_swatch": "#9a5f3d",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://www.hauslabs.com/products/triclone-skin-tech-foundation"
+  },
+  {
+   "shade_id": "haus-labs--triclone-skin-tech-foundation--425-425-medium-deep",
+   "brand_id": "haus-labs",
+   "product_id": "haus-labs--triclone-skin-tech-foundation",
+   "shade_name": "425 Medium Deep",
+   "hex_swatch": "#895322",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://www.hauslabs.com/products/triclone-skin-tech-foundation"
+  },
+  {
+   "shade_id": "haus-labs--triclone-skin-tech-foundation--440-440-medium-deep",
+   "brand_id": "haus-labs",
+   "product_id": "haus-labs--triclone-skin-tech-foundation",
+   "shade_name": "440 Medium Deep",
+   "hex_swatch": "#975d33",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://www.hauslabs.com/products/triclone-skin-tech-foundation"
+  },
+  {
+   "shade_id": "haus-labs--triclone-skin-tech-foundation--450-450-medium-deep",
+   "brand_id": "haus-labs",
+   "product_id": "haus-labs--triclone-skin-tech-foundation",
+   "shade_name": "450 Medium Deep",
+   "hex_swatch": "#945c43",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://www.hauslabs.com/products/triclone-skin-tech-foundation"
+  },
+  {
+   "shade_id": "haus-labs--triclone-skin-tech-foundation--460-460-medium-deep",
+   "brand_id": "haus-labs",
+   "product_id": "haus-labs--triclone-skin-tech-foundation",
+   "shade_name": "460 Medium Deep",
+   "hex_swatch": "#955a3b",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://www.hauslabs.com/products/triclone-skin-tech-foundation"
+  },
+  {
+   "shade_id": "haus-labs--triclone-skin-tech-foundation--470-470-medium-deep",
+   "brand_id": "haus-labs",
+   "product_id": "haus-labs--triclone-skin-tech-foundation",
+   "shade_name": "470 Medium Deep",
+   "hex_swatch": "#91542b",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://www.hauslabs.com/products/triclone-skin-tech-foundation"
+  },
+  {
+   "shade_id": "haus-labs--triclone-skin-tech-foundation--480-480-medium-deep",
+   "brand_id": "haus-labs",
+   "product_id": "haus-labs--triclone-skin-tech-foundation",
+   "shade_name": "480 Medium Deep",
+   "hex_swatch": "#794e2b",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://www.hauslabs.com/products/triclone-skin-tech-foundation"
+  },
+  {
+   "shade_id": "haus-labs--triclone-skin-tech-foundation--490-490-medium-deep",
+   "brand_id": "haus-labs",
+   "product_id": "haus-labs--triclone-skin-tech-foundation",
+   "shade_name": "490 Medium Deep",
+   "hex_swatch": "#73451a",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://www.hauslabs.com/products/triclone-skin-tech-foundation"
+  },
+  {
+   "shade_id": "haus-labs--triclone-skin-tech-foundation--500-500-deep",
+   "brand_id": "haus-labs",
+   "product_id": "haus-labs--triclone-skin-tech-foundation",
+   "shade_name": "500 Deep",
+   "hex_swatch": "#55322e",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://www.hauslabs.com/products/triclone-skin-tech-foundation"
+  },
+  {
+   "shade_id": "haus-labs--triclone-skin-tech-foundation--510-510-deep",
+   "brand_id": "haus-labs",
+   "product_id": "haus-labs--triclone-skin-tech-foundation",
+   "shade_name": "510 Deep",
+   "hex_swatch": "#6d412b",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://www.hauslabs.com/products/triclone-skin-tech-foundation"
+  },
+  {
+   "shade_id": "haus-labs--triclone-skin-tech-foundation--520-520-deep",
+   "brand_id": "haus-labs",
+   "product_id": "haus-labs--triclone-skin-tech-foundation",
+   "shade_name": "520 Deep",
+   "hex_swatch": "#682e1a",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://www.hauslabs.com/products/triclone-skin-tech-foundation"
+  },
+  {
+   "shade_id": "haus-labs--triclone-skin-tech-foundation--530-530-deep",
+   "brand_id": "haus-labs",
+   "product_id": "haus-labs--triclone-skin-tech-foundation",
+   "shade_name": "530 Deep",
+   "hex_swatch": "#663911",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://www.hauslabs.com/products/triclone-skin-tech-foundation"
+  },
+  {
+   "shade_id": "haus-labs--triclone-skin-tech-foundation--540-540-deep",
+   "brand_id": "haus-labs",
+   "product_id": "haus-labs--triclone-skin-tech-foundation",
+   "shade_name": "540 Deep",
+   "hex_swatch": "#602f1a",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://www.hauslabs.com/products/triclone-skin-tech-foundation"
+  },
+  {
+   "shade_id": "haus-labs--triclone-skin-tech-foundation--560-560-deep",
+   "brand_id": "haus-labs",
+   "product_id": "haus-labs--triclone-skin-tech-foundation",
+   "shade_name": "560 Deep",
+   "hex_swatch": "#54301f",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://www.hauslabs.com/products/triclone-skin-tech-foundation"
+  },
+  {
+   "shade_id": "haus-labs--triclone-skin-tech-foundation--570-570-deep",
+   "brand_id": "haus-labs",
+   "product_id": "haus-labs--triclone-skin-tech-foundation",
+   "shade_name": "570 Deep",
+   "hex_swatch": "#491b11",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://www.hauslabs.com/products/triclone-skin-tech-foundation"
+  },
+  {
+   "shade_id": "haus-labs--triclone-skin-tech-foundation--580-580-deep",
+   "brand_id": "haus-labs",
+   "product_id": "haus-labs--triclone-skin-tech-foundation",
+   "shade_name": "580 Deep",
+   "hex_swatch": "#441f0b",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://www.hauslabs.com/products/triclone-skin-tech-foundation"
+  },
+  {
+   "shade_id": "haus-labs--triclone-skin-tech-foundation--590-590-deep",
+   "brand_id": "haus-labs",
+   "product_id": "haus-labs--triclone-skin-tech-foundation",
+   "shade_name": "590 Deep",
+   "hex_swatch": "#361f11",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://www.hauslabs.com/products/triclone-skin-tech-foundation"
+  },
+  {
+   "shade_id": "huda-beauty--easy-blur-natural-airbrush-foundation-with-niacinamide--100b-milkshake",
+   "brand_id": "huda-beauty",
+   "product_id": "huda-beauty--easy-blur-natural-airbrush-foundation-with-niacinamide",
+   "shade_name": "Milkshake",
+   "hex_swatch": "#FBE4D6",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://hudabeauty.com/products/easy-blur-natural-airbrush-foundation-with-niacinamide-hb01166m"
+  },
+  {
+   "shade_id": "huda-beauty--easy-blur-natural-airbrush-foundation-with-niacinamide--110n-angel-food",
+   "brand_id": "huda-beauty",
+   "product_id": "huda-beauty--easy-blur-natural-airbrush-foundation-with-niacinamide",
+   "shade_name": "Angel Food",
+   "hex_swatch": "#FED7B4",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://hudabeauty.com/products/easy-blur-natural-airbrush-foundation-with-niacinamide-hb01166m"
+  },
+  {
+   "shade_id": "huda-beauty--easy-blur-natural-airbrush-foundation-with-niacinamide--120b-vanilla",
+   "brand_id": "huda-beauty",
+   "product_id": "huda-beauty--easy-blur-natural-airbrush-foundation-with-niacinamide",
+   "shade_name": "Vanilla",
+   "hex_swatch": "#FDD4B4",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://hudabeauty.com/products/easy-blur-natural-airbrush-foundation-with-niacinamide-hb01166m"
+  },
+  {
+   "shade_id": "huda-beauty--easy-blur-natural-airbrush-foundation-with-niacinamide--140g-cashew",
+   "brand_id": "huda-beauty",
+   "product_id": "huda-beauty--easy-blur-natural-airbrush-foundation-with-niacinamide",
+   "shade_name": "Cashew",
+   "hex_swatch": "#EDC3A3",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://hudabeauty.com/products/easy-blur-natural-airbrush-foundation-with-niacinamide-hb01166m"
+  },
+  {
+   "shade_id": "huda-beauty--easy-blur-natural-airbrush-foundation-with-niacinamide--150g-creme-brulee",
+   "brand_id": "huda-beauty",
+   "product_id": "huda-beauty--easy-blur-natural-airbrush-foundation-with-niacinamide",
+   "shade_name": "Creme Brulee",
+   "hex_swatch": "#E3BB93",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://hudabeauty.com/products/easy-blur-natural-airbrush-foundation-with-niacinamide-hb01166m"
+  },
+  {
+   "shade_id": "huda-beauty--easy-blur-natural-airbrush-foundation-with-niacinamide--200b-shortbread",
+   "brand_id": "huda-beauty",
+   "product_id": "huda-beauty--easy-blur-natural-airbrush-foundation-with-niacinamide",
+   "shade_name": "Shortbread",
+   "hex_swatch": "#E3BCA0",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://hudabeauty.com/products/easy-blur-natural-airbrush-foundation-with-niacinamide-hb01166m"
+  },
+  {
+   "shade_id": "huda-beauty--easy-blur-natural-airbrush-foundation-with-niacinamide--210b-chai",
+   "brand_id": "huda-beauty",
+   "product_id": "huda-beauty--easy-blur-natural-airbrush-foundation-with-niacinamide",
+   "shade_name": "Chai",
+   "hex_swatch": "#D8AD8E",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://hudabeauty.com/products/easy-blur-natural-airbrush-foundation-with-niacinamide-hb01166m"
+  },
+  {
+   "shade_id": "huda-beauty--easy-blur-natural-airbrush-foundation-with-niacinamide--220n-custard",
+   "brand_id": "huda-beauty",
+   "product_id": "huda-beauty--easy-blur-natural-airbrush-foundation-with-niacinamide",
+   "shade_name": "Custard",
+   "hex_swatch": "#D19F7E",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://hudabeauty.com/products/easy-blur-natural-airbrush-foundation-with-niacinamide-hb01166m"
+  },
+  {
+   "shade_id": "huda-beauty--easy-blur-natural-airbrush-foundation-with-niacinamide--230n-macaroon",
+   "brand_id": "huda-beauty",
+   "product_id": "huda-beauty--easy-blur-natural-airbrush-foundation-with-niacinamide",
+   "shade_name": "Macaroon",
+   "hex_swatch": "#DBA78B",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://hudabeauty.com/products/easy-blur-natural-airbrush-foundation-with-niacinamide-hb01166m"
+  },
+  {
+   "shade_id": "huda-beauty--easy-blur-natural-airbrush-foundation-with-niacinamide--240n-toasted-coconut",
+   "brand_id": "huda-beauty",
+   "product_id": "huda-beauty--easy-blur-natural-airbrush-foundation-with-niacinamide",
+   "shade_name": "Toasted Coconut",
+   "hex_swatch": "#D49F7D",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://hudabeauty.com/products/easy-blur-natural-airbrush-foundation-with-niacinamide-hb01166m"
+  },
+  {
+   "shade_id": "huda-beauty--easy-blur-natural-airbrush-foundation-with-niacinamide--250g-cheesecake",
+   "brand_id": "huda-beauty",
+   "product_id": "huda-beauty--easy-blur-natural-airbrush-foundation-with-niacinamide",
+   "shade_name": "Cheesecake",
+   "hex_swatch": "#DEAC8E",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://hudabeauty.com/products/easy-blur-natural-airbrush-foundation-with-niacinamide-hb01166m"
+  },
+  {
+   "shade_id": "huda-beauty--easy-blur-natural-airbrush-foundation-with-niacinamide--255b-apple-pie",
+   "brand_id": "huda-beauty",
+   "product_id": "huda-beauty--easy-blur-natural-airbrush-foundation-with-niacinamide",
+   "shade_name": "Apple Pie",
+   "hex_swatch": "#D19979",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://hudabeauty.com/products/easy-blur-natural-airbrush-foundation-with-niacinamide-hb01166m"
+  },
+  {
+   "shade_id": "huda-beauty--easy-blur-natural-airbrush-foundation-with-niacinamide--260w-cream-puff",
+   "brand_id": "huda-beauty",
+   "product_id": "huda-beauty--easy-blur-natural-airbrush-foundation-with-niacinamide",
+   "shade_name": "Cream Puff",
+   "hex_swatch": "#F5B37B",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://hudabeauty.com/products/easy-blur-natural-airbrush-foundation-with-niacinamide-hb01166m"
+  },
+  {
+   "shade_id": "huda-beauty--easy-blur-natural-airbrush-foundation-with-niacinamide--300n-latte",
+   "brand_id": "huda-beauty",
+   "product_id": "huda-beauty--easy-blur-natural-airbrush-foundation-with-niacinamide",
+   "shade_name": "Latte",
+   "hex_swatch": "#CD9B7D",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://hudabeauty.com/products/easy-blur-natural-airbrush-foundation-with-niacinamide-hb01166m"
+  },
+  {
+   "shade_id": "huda-beauty--easy-blur-natural-airbrush-foundation-with-niacinamide--305c-iced-frappe",
+   "brand_id": "huda-beauty",
+   "product_id": "huda-beauty--easy-blur-natural-airbrush-foundation-with-niacinamide",
+   "shade_name": "Iced Frappe",
+   "hex_swatch": "#E1A578",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://hudabeauty.com/products/easy-blur-natural-airbrush-foundation-with-niacinamide-hb01166m"
+  },
+  {
+   "shade_id": "huda-beauty--easy-blur-natural-airbrush-foundation-with-niacinamide--307n-golden-milk",
+   "brand_id": "huda-beauty",
+   "product_id": "huda-beauty--easy-blur-natural-airbrush-foundation-with-niacinamide",
+   "shade_name": "Golden Milk",
+   "hex_swatch": "#E8AC75",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://hudabeauty.com/products/easy-blur-natural-airbrush-foundation-with-niacinamide-hb01166m"
+  },
+  {
+   "shade_id": "huda-beauty--easy-blur-natural-airbrush-foundation-with-niacinamide--310g-amaretti",
+   "brand_id": "huda-beauty",
+   "product_id": "huda-beauty--easy-blur-natural-airbrush-foundation-with-niacinamide",
+   "shade_name": "Amaretti",
+   "hex_swatch": "#CA9165",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://hudabeauty.com/products/easy-blur-natural-airbrush-foundation-with-niacinamide-hb01166m"
+  },
+  {
+   "shade_id": "huda-beauty--easy-blur-natural-airbrush-foundation-with-niacinamide--320g-tresleches",
+   "brand_id": "huda-beauty",
+   "product_id": "huda-beauty--easy-blur-natural-airbrush-foundation-with-niacinamide",
+   "shade_name": "TresLeches",
+   "hex_swatch": "#BD8E6B",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://hudabeauty.com/products/easy-blur-natural-airbrush-foundation-with-niacinamide-hb01166m"
+  },
+  {
+   "shade_id": "huda-beauty--easy-blur-natural-airbrush-foundation-with-niacinamide--330n-butter-pecan",
+   "brand_id": "huda-beauty",
+   "product_id": "huda-beauty--easy-blur-natural-airbrush-foundation-with-niacinamide",
+   "shade_name": "Butter Pecan",
+   "hex_swatch": "#C9926E",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://hudabeauty.com/products/easy-blur-natural-airbrush-foundation-with-niacinamide-hb01166m"
+  },
+  {
+   "shade_id": "huda-beauty--easy-blur-natural-airbrush-foundation-with-niacinamide--340g-baklava",
+   "brand_id": "huda-beauty",
+   "product_id": "huda-beauty--easy-blur-natural-airbrush-foundation-with-niacinamide",
+   "shade_name": "Baklava",
+   "hex_swatch": "#BD8559",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://hudabeauty.com/products/easy-blur-natural-airbrush-foundation-with-niacinamide-hb01166m"
+  },
+  {
+   "shade_id": "huda-beauty--easy-blur-natural-airbrush-foundation-with-niacinamide--350g-dulce-de-leche",
+   "brand_id": "huda-beauty",
+   "product_id": "huda-beauty--easy-blur-natural-airbrush-foundation-with-niacinamide",
+   "shade_name": "Dulce De Leche",
+   "hex_swatch": "#D19B6E",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://hudabeauty.com/products/easy-blur-natural-airbrush-foundation-with-niacinamide-hb01166m"
+  },
+  {
+   "shade_id": "huda-beauty--easy-blur-natural-airbrush-foundation-with-niacinamide--355w-creme-caramel",
+   "brand_id": "huda-beauty",
+   "product_id": "huda-beauty--easy-blur-natural-airbrush-foundation-with-niacinamide",
+   "shade_name": "Creme Caramel",
+   "hex_swatch": "#DF9D5B",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://hudabeauty.com/products/easy-blur-natural-airbrush-foundation-with-niacinamide-hb01166m"
+  },
+  {
+   "shade_id": "huda-beauty--easy-blur-natural-airbrush-foundation-with-niacinamide--400g-macchiato",
+   "brand_id": "huda-beauty",
+   "product_id": "huda-beauty--easy-blur-natural-airbrush-foundation-with-niacinamide",
+   "shade_name": "Macchiato",
+   "hex_swatch": "#CB906E",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://hudabeauty.com/products/easy-blur-natural-airbrush-foundation-with-niacinamide-hb01166m"
+  },
+  {
+   "shade_id": "huda-beauty--easy-blur-natural-airbrush-foundation-with-niacinamide--420g-toffee",
+   "brand_id": "huda-beauty",
+   "product_id": "huda-beauty--easy-blur-natural-airbrush-foundation-with-niacinamide",
+   "shade_name": "Toffee",
+   "hex_swatch": "#C18355",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://hudabeauty.com/products/easy-blur-natural-airbrush-foundation-with-niacinamide-hb01166m"
+  },
+  {
+   "shade_id": "huda-beauty--easy-blur-natural-airbrush-foundation-with-niacinamide--425n-pistachio-cream",
+   "brand_id": "huda-beauty",
+   "product_id": "huda-beauty--easy-blur-natural-airbrush-foundation-with-niacinamide",
+   "shade_name": "Pistachio Cream",
+   "hex_swatch": "#DA905A",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://hudabeauty.com/products/easy-blur-natural-airbrush-foundation-with-niacinamide-hb01166m"
+  },
+  {
+   "shade_id": "huda-beauty--easy-blur-natural-airbrush-foundation-with-niacinamide--430n-gingerbread",
+   "brand_id": "huda-beauty",
+   "product_id": "huda-beauty--easy-blur-natural-airbrush-foundation-with-niacinamide",
+   "shade_name": "Gingerbread",
+   "hex_swatch": "#B57746",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://hudabeauty.com/products/easy-blur-natural-airbrush-foundation-with-niacinamide-hb01166m"
+  },
+  {
+   "shade_id": "huda-beauty--easy-blur-natural-airbrush-foundation-with-niacinamide--440g-cinnamon",
+   "brand_id": "huda-beauty",
+   "product_id": "huda-beauty--easy-blur-natural-airbrush-foundation-with-niacinamide",
+   "shade_name": "Cinnamon",
+   "hex_swatch": "#A26324",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://hudabeauty.com/products/easy-blur-natural-airbrush-foundation-with-niacinamide-hb01166m"
+  },
+  {
+   "shade_id": "huda-beauty--easy-blur-natural-airbrush-foundation-with-niacinamide--450g-chocolate-mousse",
+   "brand_id": "huda-beauty",
+   "product_id": "huda-beauty--easy-blur-natural-airbrush-foundation-with-niacinamide",
+   "shade_name": "Chocolate Mousse",
+   "hex_swatch": "#985E30",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://hudabeauty.com/products/easy-blur-natural-airbrush-foundation-with-niacinamide-hb01166m"
+  },
+  {
+   "shade_id": "huda-beauty--easy-blur-natural-airbrush-foundation-with-niacinamide--455r-peanut-butter",
+   "brand_id": "huda-beauty",
+   "product_id": "huda-beauty--easy-blur-natural-airbrush-foundation-with-niacinamide",
+   "shade_name": "Peanut Butter",
+   "hex_swatch": "#8F541E",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://hudabeauty.com/products/easy-blur-natural-airbrush-foundation-with-niacinamide-hb01166m"
+  },
+  {
+   "shade_id": "huda-beauty--easy-blur-natural-airbrush-foundation-with-niacinamide--500g-mocha",
+   "brand_id": "huda-beauty",
+   "product_id": "huda-beauty--easy-blur-natural-airbrush-foundation-with-niacinamide",
+   "shade_name": "Mocha",
+   "hex_swatch": "#8D582C",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://hudabeauty.com/products/easy-blur-natural-airbrush-foundation-with-niacinamide-hb01166m"
+  },
+  {
+   "shade_id": "huda-beauty--easy-blur-natural-airbrush-foundation-with-niacinamide--510r-cocoa",
+   "brand_id": "huda-beauty",
+   "product_id": "huda-beauty--easy-blur-natural-airbrush-foundation-with-niacinamide",
+   "shade_name": "Cocoa",
+   "hex_swatch": "#885842",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://hudabeauty.com/products/easy-blur-natural-airbrush-foundation-with-niacinamide-hb01166m"
+  },
+  {
+   "shade_id": "huda-beauty--easy-blur-natural-airbrush-foundation-with-niacinamide--550r-hot-fudge",
+   "brand_id": "huda-beauty",
+   "product_id": "huda-beauty--easy-blur-natural-airbrush-foundation-with-niacinamide",
+   "shade_name": "Hot Fudge",
+   "hex_swatch": "#734A39",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://hudabeauty.com/products/easy-blur-natural-airbrush-foundation-with-niacinamide-hb01166m"
+  },
+  {
+   "shade_id": "huda-beauty--easy-blur-natural-airbrush-foundation-with-niacinamide--560r-ganache",
+   "brand_id": "huda-beauty",
+   "product_id": "huda-beauty--easy-blur-natural-airbrush-foundation-with-niacinamide",
+   "shade_name": "Ganache",
+   "hex_swatch": "#643F38",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://hudabeauty.com/products/easy-blur-natural-airbrush-foundation-with-niacinamide-hb01166m"
+  },
+  {
+   "shade_id": "huda-beauty--easy-blur-natural-airbrush-foundation-with-niacinamide--570w-chocolate-swirl",
+   "brand_id": "huda-beauty",
+   "product_id": "huda-beauty--easy-blur-natural-airbrush-foundation-with-niacinamide",
+   "shade_name": "Chocolate Swirl",
+   "hex_swatch": "#592B1A",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://hudabeauty.com/products/easy-blur-natural-airbrush-foundation-with-niacinamide-hb01166m"
+  },
+  {
+   "shade_id": "huda-beauty--easy-blur-natural-airbrush-foundation-with-niacinamide--580n-truffle-cake",
+   "brand_id": "huda-beauty",
+   "product_id": "huda-beauty--easy-blur-natural-airbrush-foundation-with-niacinamide",
+   "shade_name": "Truffle Cake",
+   "hex_swatch": "#48261A",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://hudabeauty.com/products/easy-blur-natural-airbrush-foundation-with-niacinamide-hb01166m"
+  },
+  {
+   "shade_id": "huda-beauty--easy-blur-natural-airbrush-foundation-with-niacinamide--590r-true-lava-cake",
+   "brand_id": "huda-beauty",
+   "product_id": "huda-beauty--easy-blur-natural-airbrush-foundation-with-niacinamide",
+   "shade_name": "True Lava Cake",
+   "hex_swatch": "#5d352a",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://hudabeauty.com/products/easy-blur-natural-airbrush-foundation-with-niacinamide-hb01166m"
+  },
+  {
+   "shade_id": "huda-beauty--easy-blur-natural-airbrush-foundation-with-niacinamide--595n-molten-cocoa",
+   "brand_id": "huda-beauty",
+   "product_id": "huda-beauty--easy-blur-natural-airbrush-foundation-with-niacinamide",
+   "shade_name": "Molten Cocoa",
+   "hex_swatch": "#2C1917",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://hudabeauty.com/products/easy-blur-natural-airbrush-foundation-with-niacinamide-hb01166m"
+  },
+  {
+   "shade_id": "huda-beauty--easy-blur-natural-airbrush-foundation-with-niacinamide--600n-espresso",
+   "brand_id": "huda-beauty",
+   "product_id": "huda-beauty--easy-blur-natural-airbrush-foundation-with-niacinamide",
+   "shade_name": "Espresso",
+   "hex_swatch": "#45332E",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://hudabeauty.com/products/easy-blur-natural-airbrush-foundation-with-niacinamide-hb01166m"
+  },
+  {
+   "shade_id": "mac--studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control--c3-5-c3-5",
+   "brand_id": "mac",
+   "product_id": "mac--studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control",
+   "shade_name": "C3.5",
+   "hex_swatch": "#E2B68D",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://www.maccosmetics.com/products/studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control"
+  },
+  {
+   "shade_id": "mac--studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control--c4-c4",
+   "brand_id": "mac",
+   "product_id": "mac--studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control",
+   "shade_name": "C4",
+   "hex_swatch": "#EBCDB1",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://www.maccosmetics.com/products/studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control"
+  },
+  {
+   "shade_id": "mac--studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control--c4-5-c4-5",
+   "brand_id": "mac",
+   "product_id": "mac--studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control",
+   "shade_name": "C4.5",
+   "hex_swatch": "#E8B990",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://www.maccosmetics.com/products/studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control"
+  },
+  {
+   "shade_id": "mac--studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control--c40-c40",
+   "brand_id": "mac",
+   "product_id": "mac--studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control",
+   "shade_name": "C40",
+   "hex_swatch": "#E9C599",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://www.maccosmetics.com/products/studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control"
+  },
+  {
+   "shade_id": "mac--studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control--c45-c45",
+   "brand_id": "mac",
+   "product_id": "mac--studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control",
+   "shade_name": "C45",
+   "hex_swatch": "#CDAB72",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://www.maccosmetics.com/products/studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control"
+  },
+  {
+   "shade_id": "mac--studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control--c5-c5",
+   "brand_id": "mac",
+   "product_id": "mac--studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control",
+   "shade_name": "C5",
+   "hex_swatch": "#DFA578",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://www.maccosmetics.com/products/studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control"
+  },
+  {
+   "shade_id": "mac--studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control--c55-c55",
+   "brand_id": "mac",
+   "product_id": "mac--studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control",
+   "shade_name": "C55",
+   "hex_swatch": "#865836",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://www.maccosmetics.com/products/studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control"
+  },
+  {
+   "shade_id": "mac--studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control--c8-c8",
+   "brand_id": "mac",
+   "product_id": "mac--studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control",
+   "shade_name": "C8",
+   "hex_swatch": "#B97F4D",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://www.maccosmetics.com/products/studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control"
+  },
+  {
+   "shade_id": "mac--studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control--n4-n4",
+   "brand_id": "mac",
+   "product_id": "mac--studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control",
+   "shade_name": "N4",
+   "hex_swatch": "#EAC6AA",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://www.maccosmetics.com/products/studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control"
+  },
+  {
+   "shade_id": "mac--studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control--n4-5-n4-5",
+   "brand_id": "mac",
+   "product_id": "mac--studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control",
+   "shade_name": "N4.5",
+   "hex_swatch": "#D6B59C",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://www.maccosmetics.com/products/studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control"
+  },
+  {
+   "shade_id": "mac--studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control--n4-75-n4-75",
+   "brand_id": "mac",
+   "product_id": "mac--studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control",
+   "shade_name": "N4.75",
+   "hex_swatch": "#DFBFA1",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://www.maccosmetics.com/products/studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control"
+  },
+  {
+   "shade_id": "mac--studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control--n5-n5",
+   "brand_id": "mac",
+   "product_id": "mac--studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control",
+   "shade_name": "N5",
+   "hex_swatch": "#E1B992",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://www.maccosmetics.com/products/studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control"
+  },
+  {
+   "shade_id": "mac--studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control--n6-n6",
+   "brand_id": "mac",
+   "product_id": "mac--studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control",
+   "shade_name": "N6",
+   "hex_swatch": "#D2A47E",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://www.maccosmetics.com/products/studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control"
+  },
+  {
+   "shade_id": "mac--studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control--n6-5-n6-5",
+   "brand_id": "mac",
+   "product_id": "mac--studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control",
+   "shade_name": "N6.5",
+   "hex_swatch": "#DAAF8B",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://www.maccosmetics.com/products/studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control"
+  },
+  {
+   "shade_id": "mac--studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control--nc10-nc10",
+   "brand_id": "mac",
+   "product_id": "mac--studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control",
+   "shade_name": "NC10",
+   "hex_swatch": "#DAC2AC",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://www.maccosmetics.com/products/studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control"
+  },
+  {
+   "shade_id": "mac--studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control--nc12-nc12",
+   "brand_id": "mac",
+   "product_id": "mac--studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control",
+   "shade_name": "NC12",
+   "hex_swatch": "#E7D1BD",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://www.maccosmetics.com/products/studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control"
+  },
+  {
+   "shade_id": "mac--studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control--nc13-nc13",
+   "brand_id": "mac",
+   "product_id": "mac--studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control",
+   "shade_name": "NC13",
+   "hex_swatch": "#F2D1AA",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://www.maccosmetics.com/products/studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control"
+  },
+  {
+   "shade_id": "mac--studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control--nc15-nc15",
+   "brand_id": "mac",
+   "product_id": "mac--studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control",
+   "shade_name": "NC15",
+   "hex_swatch": "#D6B38A",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://www.maccosmetics.com/products/studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control"
+  },
+  {
+   "shade_id": "mac--studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control--nc16-nc16",
+   "brand_id": "mac",
+   "product_id": "mac--studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control",
+   "shade_name": "NC16",
+   "hex_swatch": "#DAB694",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://www.maccosmetics.com/products/studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control"
+  },
+  {
+   "shade_id": "mac--studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control--nc17-nc17",
+   "brand_id": "mac",
+   "product_id": "mac--studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control",
+   "shade_name": "NC17",
+   "hex_swatch": "#CDA67D",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://www.maccosmetics.com/products/studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control"
+  },
+  {
+   "shade_id": "mac--studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control--nc18-nc18",
+   "brand_id": "mac",
+   "product_id": "mac--studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control",
+   "shade_name": "NC18",
+   "hex_swatch": "#D9AA81",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://www.maccosmetics.com/products/studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control"
+  },
+  {
+   "shade_id": "mac--studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control--nc20-nc20",
+   "brand_id": "mac",
+   "product_id": "mac--studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control",
+   "shade_name": "NC20",
+   "hex_swatch": "#D2A173",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://www.maccosmetics.com/products/studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control"
+  },
+  {
+   "shade_id": "mac--studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control--nc25-nc25",
+   "brand_id": "mac",
+   "product_id": "mac--studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control",
+   "shade_name": "NC25",
+   "hex_swatch": "#D59E6F",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://www.maccosmetics.com/products/studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control"
+  },
+  {
+   "shade_id": "mac--studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control--nc27-nc27",
+   "brand_id": "mac",
+   "product_id": "mac--studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control",
+   "shade_name": "NC27",
+   "hex_swatch": "#CFA27F",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://www.maccosmetics.com/products/studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control"
+  },
+  {
+   "shade_id": "mac--studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control--nc30-nc30",
+   "brand_id": "mac",
+   "product_id": "mac--studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control",
+   "shade_name": "NC30",
+   "hex_swatch": "#CDA57A",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://www.maccosmetics.com/products/studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control"
+  },
+  {
+   "shade_id": "mac--studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control--nc35-nc35",
+   "brand_id": "mac",
+   "product_id": "mac--studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control",
+   "shade_name": "NC35",
+   "hex_swatch": "#CD9A70",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://www.maccosmetics.com/products/studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control"
+  },
+  {
+   "shade_id": "mac--studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control--nc37-nc37",
+   "brand_id": "mac",
+   "product_id": "mac--studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control",
+   "shade_name": "NC37",
+   "hex_swatch": "#C79367",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://www.maccosmetics.com/products/studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control"
+  },
+  {
+   "shade_id": "mac--studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control--nc38-nc38",
+   "brand_id": "mac",
+   "product_id": "mac--studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control",
+   "shade_name": "NC38",
+   "hex_swatch": "#BF9768",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://www.maccosmetics.com/products/studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control"
+  },
+  {
+   "shade_id": "mac--studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control--nc40-nc40",
+   "brand_id": "mac",
+   "product_id": "mac--studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control",
+   "shade_name": "NC40",
+   "hex_swatch": "#C29168",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://www.maccosmetics.com/products/studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control"
+  },
+  {
+   "shade_id": "mac--studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control--nc42-nc42",
+   "brand_id": "mac",
+   "product_id": "mac--studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control",
+   "shade_name": "NC42",
+   "hex_swatch": "#C89061",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://www.maccosmetics.com/products/studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control"
+  },
+  {
+   "shade_id": "mac--studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control--nc44-nc44",
+   "brand_id": "mac",
+   "product_id": "mac--studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control",
+   "shade_name": "NC44",
+   "hex_swatch": "#BC8A65",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://www.maccosmetics.com/products/studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control"
+  },
+  {
+   "shade_id": "mac--studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control--nc45-nc45",
+   "brand_id": "mac",
+   "product_id": "mac--studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control",
+   "shade_name": "NC45",
+   "hex_swatch": "#BB845A",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://www.maccosmetics.com/products/studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control"
+  },
+  {
+   "shade_id": "mac--studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control--nc45-5-nc45-5",
+   "brand_id": "mac",
+   "product_id": "mac--studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control",
+   "shade_name": "NC45.5",
+   "hex_swatch": "#AF835C",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://www.maccosmetics.com/products/studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control"
+  },
+  {
+   "shade_id": "mac--studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control--nc46-nc46",
+   "brand_id": "mac",
+   "product_id": "mac--studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control",
+   "shade_name": "NC46",
+   "hex_swatch": "#AF7A50",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://www.maccosmetics.com/products/studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control"
+  },
+  {
+   "shade_id": "mac--studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control--nc47-nc47",
+   "brand_id": "mac",
+   "product_id": "mac--studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control",
+   "shade_name": "NC47",
+   "hex_swatch": "#A56F45",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://www.maccosmetics.com/products/studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control"
+  },
+  {
+   "shade_id": "mac--studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control--nc5-nc5",
+   "brand_id": "mac",
+   "product_id": "mac--studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control",
+   "shade_name": "NC5",
+   "hex_swatch": "#DBBFA3",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://www.maccosmetics.com/products/studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control"
+  },
+  {
+   "shade_id": "mac--studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control--nc50-nc50",
+   "brand_id": "mac",
+   "product_id": "mac--studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control",
+   "shade_name": "NC50",
+   "hex_swatch": "#835233",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://www.maccosmetics.com/products/studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control"
+  },
+  {
+   "shade_id": "mac--studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control--nc55-nc55",
+   "brand_id": "mac",
+   "product_id": "mac--studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control",
+   "shade_name": "NC55",
+   "hex_swatch": "#7F5437",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://www.maccosmetics.com/products/studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control"
+  },
+  {
+   "shade_id": "mac--studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control--nc58-nc58",
+   "brand_id": "mac",
+   "product_id": "mac--studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control",
+   "shade_name": "NC58",
+   "hex_swatch": "#805234",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://www.maccosmetics.com/products/studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control"
+  },
+  {
+   "shade_id": "mac--studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control--nc60-nc60",
+   "brand_id": "mac",
+   "product_id": "mac--studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control",
+   "shade_name": "NC60",
+   "hex_swatch": "#7C5537",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://www.maccosmetics.com/products/studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control"
+  },
+  {
+   "shade_id": "mac--studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control--nc63-nc63",
+   "brand_id": "mac",
+   "product_id": "mac--studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control",
+   "shade_name": "NC63",
+   "hex_swatch": "#583425",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://www.maccosmetics.com/products/studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control"
+  },
+  {
+   "shade_id": "mac--studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control--nc65-nc65",
+   "brand_id": "mac",
+   "product_id": "mac--studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control",
+   "shade_name": "NC65",
+   "hex_swatch": "#442A1C",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://www.maccosmetics.com/products/studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control"
+  },
+  {
+   "shade_id": "mac--studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control--nw10-nw10",
+   "brand_id": "mac",
+   "product_id": "mac--studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control",
+   "shade_name": "NW10",
+   "hex_swatch": "#E7CDB4",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://www.maccosmetics.com/products/studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control"
+  },
+  {
+   "shade_id": "mac--studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control--nw13-nw13",
+   "brand_id": "mac",
+   "product_id": "mac--studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control",
+   "shade_name": "NW13",
+   "hex_swatch": "#E4BE9C",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://www.maccosmetics.com/products/studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control"
+  },
+  {
+   "shade_id": "mac--studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control--nw15-nw15",
+   "brand_id": "mac",
+   "product_id": "mac--studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control",
+   "shade_name": "NW15",
+   "hex_swatch": "#D4A67A",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://www.maccosmetics.com/products/studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control"
+  },
+  {
+   "shade_id": "mac--studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control--nw18-nw18",
+   "brand_id": "mac",
+   "product_id": "mac--studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control",
+   "shade_name": "NW18",
+   "hex_swatch": "#CC9971",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://www.maccosmetics.com/products/studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control"
+  },
+  {
+   "shade_id": "mac--studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control--nw20-nw20",
+   "brand_id": "mac",
+   "product_id": "mac--studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control",
+   "shade_name": "NW20",
+   "hex_swatch": "#C49776",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://www.maccosmetics.com/products/studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control"
+  },
+  {
+   "shade_id": "mac--studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control--nw22-nw22",
+   "brand_id": "mac",
+   "product_id": "mac--studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control",
+   "shade_name": "NW22",
+   "hex_swatch": "#CC976C",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://www.maccosmetics.com/products/studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control"
+  },
+  {
+   "shade_id": "mac--studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control--nw25-nw25",
+   "brand_id": "mac",
+   "product_id": "mac--studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control",
+   "shade_name": "NW25",
+   "hex_swatch": "#BC8A63",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://www.maccosmetics.com/products/studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control"
+  },
+  {
+   "shade_id": "mac--studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control--nw30-nw30",
+   "brand_id": "mac",
+   "product_id": "mac--studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control",
+   "shade_name": "NW30",
+   "hex_swatch": "#BB8B69",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://www.maccosmetics.com/products/studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control"
+  },
+  {
+   "shade_id": "mac--studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control--nw33-nw33",
+   "brand_id": "mac",
+   "product_id": "mac--studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control",
+   "shade_name": "NW33",
+   "hex_swatch": "#A77557",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://www.maccosmetics.com/products/studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control"
+  },
+  {
+   "shade_id": "mac--studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control--nw35-nw35",
+   "brand_id": "mac",
+   "product_id": "mac--studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control",
+   "shade_name": "NW35",
+   "hex_swatch": "#B7835C",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://www.maccosmetics.com/products/studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control"
+  },
+  {
+   "shade_id": "mac--studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control--nw40-nw40",
+   "brand_id": "mac",
+   "product_id": "mac--studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control",
+   "shade_name": "NW40",
+   "hex_swatch": "#91623B",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://www.maccosmetics.com/products/studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control"
+  },
+  {
+   "shade_id": "mac--studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control--nw43-nw43",
+   "brand_id": "mac",
+   "product_id": "mac--studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control",
+   "shade_name": "NW43",
+   "hex_swatch": "#8B5739",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://www.maccosmetics.com/products/studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control"
+  },
+  {
+   "shade_id": "mac--studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control--nw44-nw44",
+   "brand_id": "mac",
+   "product_id": "mac--studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control",
+   "shade_name": "NW44",
+   "hex_swatch": "#6F4632",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://www.maccosmetics.com/products/studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control"
+  },
+  {
+   "shade_id": "mac--studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control--nw45-nw45",
+   "brand_id": "mac",
+   "product_id": "mac--studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control",
+   "shade_name": "NW45",
+   "hex_swatch": "#7B4E31",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://www.maccosmetics.com/products/studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control"
+  },
+  {
+   "shade_id": "mac--studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control--nw46-nw46",
+   "brand_id": "mac",
+   "product_id": "mac--studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control",
+   "shade_name": "NW46",
+   "hex_swatch": "#79482B",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://www.maccosmetics.com/products/studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control"
+  },
+  {
+   "shade_id": "mac--studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control--nw47-nw47",
+   "brand_id": "mac",
+   "product_id": "mac--studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control",
+   "shade_name": "NW47",
+   "hex_swatch": "#6E4526",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://www.maccosmetics.com/products/studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control"
+  },
+  {
+   "shade_id": "mac--studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control--nw48-nw48",
+   "brand_id": "mac",
+   "product_id": "mac--studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control",
+   "shade_name": "NW48",
+   "hex_swatch": "#73452E",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://www.maccosmetics.com/products/studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control"
+  },
+  {
+   "shade_id": "mac--studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control--nw5-nw5",
+   "brand_id": "mac",
+   "product_id": "mac--studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control",
+   "shade_name": "NW5",
+   "hex_swatch": "#E5CBB3",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://www.maccosmetics.com/products/studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control"
+  },
+  {
+   "shade_id": "mac--studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control--nw50-nw50",
+   "brand_id": "mac",
+   "product_id": "mac--studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control",
+   "shade_name": "NW50",
+   "hex_swatch": "#764A2F",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://www.maccosmetics.com/products/studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control"
+  },
+  {
+   "shade_id": "mac--studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control--nw53-nw53",
+   "brand_id": "mac",
+   "product_id": "mac--studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control",
+   "shade_name": "NW53",
+   "hex_swatch": "#6D452E",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://www.maccosmetics.com/products/studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control"
+  },
+  {
+   "shade_id": "mac--studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control--nw55-nw55",
+   "brand_id": "mac",
+   "product_id": "mac--studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control",
+   "shade_name": "NW55",
+   "hex_swatch": "#5D3826",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://www.maccosmetics.com/products/studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control"
+  },
+  {
+   "shade_id": "mac--studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control--nw57-nw57",
+   "brand_id": "mac",
+   "product_id": "mac--studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control",
+   "shade_name": "NW57",
+   "hex_swatch": "#422A1D",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://www.maccosmetics.com/products/studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control"
+  },
+  {
+   "shade_id": "mac--studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control--nw58-nw58",
+   "brand_id": "mac",
+   "product_id": "mac--studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control",
+   "shade_name": "NW58",
+   "hex_swatch": "#4D2F20",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://www.maccosmetics.com/products/studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control"
+  },
+  {
+   "shade_id": "mac--studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control--nw60-nw60",
+   "brand_id": "mac",
+   "product_id": "mac--studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control",
+   "shade_name": "NW60",
+   "hex_swatch": "#38231A",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://www.maccosmetics.com/products/studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control"
+  },
+  {
+   "shade_id": "mac--studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control--nw65-nw65",
+   "brand_id": "mac",
+   "product_id": "mac--studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control",
+   "shade_name": "NW65",
+   "hex_swatch": "#38261F",
+   "verification_status": "brand_swatch_data",
+   "source_url": "https://www.maccosmetics.com/products/studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control"
+  }
+ ]
+}
