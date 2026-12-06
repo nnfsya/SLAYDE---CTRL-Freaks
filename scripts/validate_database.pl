@@ -58,6 +58,51 @@ chk( none(sub { !$_->{verification_status} || !$_->{source_url} }, \@shades), "e
 chk( scalar( grep { $_->{category} eq 'international' } @brands ) == 11, "11 international brands" );
 chk( scalar( grep { $_->{category} eq 'local' } @brands ) == 10, "10 local brands" );
 
+# ---- official HEX overrides validation ----
+my $OVR = "$ROOT/data/official_hex_overrides.json";
+if (-e $OVR) {
+  open my $oh, '<:encoding(UTF-8)', $OVR or die "cannot open $OVR: $!";
+  my $ov = JSON::PP->new->decode(do { local $/; <$oh> });
+  close $oh;
+  my @ovr = @{ $ov->{overrides} };
+
+  # 1. every override maps to exactly one shade, and was applied
+  my %shade_by_id;
+  $shade_by_id{ $_->{shade_id} }++ for @shades;
+  my %applied;
+  for my $o (@ovr) {
+    my $sid = $o->{shade_id};
+    chk( scalar( grep { $_->{shade_id} eq $sid } @shades ) == 1, "override target exists exactly once: $sid" );
+    my ($rec) = grep { $_->{shade_id} eq $sid } @shades;
+    if ($rec) {
+      chk( $rec->{hex_swatch} eq $o->{hex_swatch}, "override HEX applied verbatim: $sid" );
+      chk( $rec->{verification_status} eq 'brand_swatch_data', "override status is brand_swatch_data: $sid" );
+      chk( $rec->{source_url} eq $o->{source_url}, "override source_url applied: $sid" );
+      $applied{$sid} = 1;
+    } else {
+      chk( 0, "override target missing: $sid" );
+    }
+  }
+  # 2. no duplicate overrides
+  my %dup; $dup{ $_->{shade_id} }++ for @ovr;
+  chk( none(sub { $_ > 1 }, [ values %dup ]), "no duplicate overrides in official_hex_overrides.json" );
+  # 3. count: exactly 304 applied
+  chk( scalar(@ovr) == 304, "override file contains exactly 304 records (got " . scalar(@ovr) . ")" );
+  chk( scalar(keys %applied) == 304, "exactly 304 overrides applied to database" );
+  # 4. per-brand counts
+  my %obc; $obc{ $_->{brand_id} }++ for @ovr;
+  chk( $obc{'fenty-beauty'} == 148, "Fenty overrides = 148" );
+  chk( $obc{'mac'} == 67,           "MAC overrides = 67" );
+  chk( $obc{'haus-labs'} == 51,     "Haus Labs overrides = 51" );
+  chk( $obc{'huda-beauty'} == 38,   "Huda Beauty overrides = 38" );
+  # 5. no other brand got overrides
+  chk( scalar(keys %obc) == 4, "overrides touch only the 4 approved brands" );
+  # 6. every overridden record: no lab value, skin_depth/undertone unchanged is
+  #    guaranteed because overrides only set 3 fields; verify lab stays null for these
+  chk( none(sub { $applied{ $_->{shade_id} } && $_->{lab_d65_2deg} }, \@shades),
+       "no overridden record gained a lab value" );
+}
+
 print "\nShades per brand:\n";
 my %byBrand;
 $byBrand{ $_->{brand_id} }++ for @shades;
