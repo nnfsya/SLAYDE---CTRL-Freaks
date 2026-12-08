@@ -5,47 +5,44 @@ import { useRouter } from "next/navigation";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import {
-  DIRECTORY_BRANDS,
-  DIRECTORY_PRODUCTS,
-  DIRECTORY_UNDERTONES,
-  DIRECTORY_DEPTHS,
-} from "@/lib/brandDirectory";
+  getBrands,
+  getProducts,
+  getShades,
+  getDatabaseStats,
+} from "@/lib/foundationDb.js";
 
-function ProductCard({ product, onOpen }) {
+function ProductCard({ product, brandName, shadeCount, onOpen }) {
   return (
     <div className="flex flex-col overflow-hidden rounded-4xl border border-blush bg-white shadow-card transition hover:-translate-y-1 hover:shadow-soft">
-      {/* illustration header */}
-      <div
-        className="relative flex h-36 items-center justify-center"
-        style={{
-          background: `linear-gradient(135deg, ${product.tint}55, #FCE4EC)`,
-        }}
-      >
-        <span className="text-5xl">{product.illustration}</span>
+      {/* illustration header — neutral branding, no invented imagery */}
+      <div className="relative flex h-36 items-center justify-center bg-gradient-to-br from-pastel to-cream">
+        <span className="text-5xl">🧴</span>
         <span className="absolute right-3 top-3 rounded-full bg-white/80 px-3 py-1 text-[10px] font-bold uppercase tracking-wide text-rose">
-          Demo Data
+          {shadeCount} shades
         </span>
       </div>
 
       <div className="flex flex-1 flex-col p-6">
         <p className="text-xs font-semibold uppercase tracking-widest text-rose">
-          {product.brandName}
+          {brandName}
         </p>
         <h3 className="mt-1 font-display text-xl font-semibold leading-snug">
-          {product.name}
+          {product.official_product_name}
         </h3>
         <p className="mt-2 flex-1 text-sm leading-relaxed text-ink/70">
-          {product.description}
+          {product.product_type.replace(/_/g, " ")} ·{" "}
+          {product.product_source_type === "brand_website"
+            ? "sourced from the brand's official site"
+            : product.product_source_type === "retailer_unverified"
+              ? "sourced from a retailer (unverified by the brand)"
+              : product.product_source_type.replace(/_/g, " ")}
         </p>
         <div className="mt-3 flex flex-wrap gap-2 text-[11px] font-semibold">
           <span className="rounded-full bg-pastel px-3 py-1 text-ink/70">
-            {product.shadeCount} shades
+            {product.coverage ? `${product.coverage} coverage` : "coverage n/a"}
           </span>
           <span className="rounded-full bg-pastel px-3 py-1 text-ink/70">
-            {product.coverage} coverage
-          </span>
-          <span className="rounded-full bg-pastel px-3 py-1 text-ink/70">
-            {product.finish} finish
+            {product.finish ? `${product.finish} finish` : "finish n/a"}
           </span>
         </div>
         <div className="mt-5 flex gap-2">
@@ -53,7 +50,7 @@ function ProductCard({ product, onOpen }) {
             View Shades
           </button>
           <a
-            href={`/shade-matcher?brand=${product.brandId}&product=${product.id}`}
+            href={`/shade-matcher?brand=${product.brand_id}&product=${product.product_id}`}
             className="btn-secondary flex-1 !px-4 !py-2.5 text-xs"
           >
             Find My Shade →
@@ -69,21 +66,28 @@ function ShadeList({ shades }) {
     <div className="grid grid-cols-2 gap-3 sm:grid-cols-3">
       {shades.map((s) => (
         <div
-          key={`${s.shadeCode}-${s.shadeName}`}
+          key={s.shade_id}
           className="rounded-3xl border border-blush bg-cream p-3"
         >
           <div className="flex items-center gap-2">
-            <span
-              className="h-9 w-9 shrink-0 rounded-xl border border-white shadow"
-              style={{ backgroundColor: s.hex }}
-            />
+            {s.hex_swatch ? (
+              <span
+                className="h-9 w-9 shrink-0 rounded-xl border border-white shadow"
+                style={{ backgroundColor: s.hex_swatch }}
+              />
+            ) : (
+              <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-pastel text-[9px] font-bold text-ink/50">
+                n/a
+              </span>
+            )}
             <div className="min-w-0">
-              <p className="truncate text-xs font-semibold">{s.shadeName}</p>
-              <p className="text-[11px] text-ink/50">{s.shadeCode}</p>
+              <p className="truncate text-xs font-semibold">{s.shade_name}</p>
+              <p className="text-[11px] text-ink/50">{s.shade_code ?? "—"}</p>
             </div>
           </div>
           <p className="mt-2 text-[11px] text-ink/60">
-            {s.undertone} · {s.skinDepth}
+            {s.undertone ?? "undertone n/a"} ·{" "}
+            {s.skin_depth ?? "depth n/a"}
           </p>
         </div>
       ))}
@@ -99,16 +103,32 @@ export default function FoundationBrandsPage() {
   const [depth, setDepth] = useState(null);
   const [detail, setDetail] = useState(null);
 
+  const brands = useMemo(() => getBrands(), []);
+  const dbStats = useMemo(() => getDatabaseStats(), []);
+  const allProducts = useMemo(() => getProducts(), []);
+
   const filtered = useMemo(() => {
     const q = query.trim().toLowerCase();
-    return DIRECTORY_PRODUCTS.filter((p) => {
-      if (q && !`${p.brandName} ${p.name}`.toLowerCase().includes(q)) return false;
-      if (brandFilter !== "all" && p.brandId !== brandFilter) return false;
-      if (undertone && !p.shades.some((s) => s.undertone === undertone)) return false;
-      if (depth && !p.shades.some((s) => s.skinDepth === depth)) return false;
+    return allProducts.filter((p) => {
+      const brandName =
+        brands.find((b) => b.brand_id === p.brand_id)?.brand_name ?? "";
+      if (q && !`${brandName} ${p.official_product_name}`.toLowerCase().includes(q))
+        return false;
+      if (brandFilter !== "all" && p.brand_id !== brandFilter) return false;
+      if (p.is_placeholder) return false;
+      const shades = getShades({ productId: p.product_id });
+      if (undertone && !shades.some((s) => (s.undertone ?? "").toLowerCase().includes(undertone.toLowerCase())))
+        return false;
+      if (depth && !shades.some((s) => (s.skin_depth ?? "").toLowerCase().includes(depth.toLowerCase())))
+        return false;
       return true;
     });
-  }, [query, brandFilter, undertone, depth]);
+  }, [allProducts, brands, query, brandFilter, undertone, depth]);
+
+  const detailShades = useMemo(
+    () => (detail ? getShades({ productId: detail.product_id }) : []),
+    [detail],
+  );
 
   const clearFilters = () => {
     setQuery("");
@@ -128,10 +148,10 @@ export default function FoundationBrandsPage() {
             Explore the Brands
           </h1>
           <p className="mx-auto mt-4 max-w-xl text-sm leading-relaxed text-ink/70">
-            Browse demo foundation catalogues from five popular brands.{" "}
-            <strong className="text-rose">Demo mode:</strong> all products,
-            shade records and swatches are illustrative samples — not official
-            product specifications or availability.
+            Browse {dbStats.products} real foundation products from{" "}
+            {dbStats.brands} brands, with {dbStats.shades} shade records. Shade
+            swatches and descriptors are sourced data — records without colour
+            data are shown honestly rather than filled in.
           </p>
         </div>
 
@@ -148,17 +168,17 @@ export default function FoundationBrandsPage() {
             >
               All Brands
             </button>
-            {DIRECTORY_BRANDS.map((b) => (
+            {brands.map((b) => (
               <button
-                key={b.id}
-                onClick={() => setBrandFilter(brandFilter === b.id ? "all" : b.id)}
+                key={b.brand_id}
+                onClick={() => setBrandFilter(brandFilter === b.brand_id ? "all" : b.brand_id)}
                 className={`rounded-full px-5 py-2 text-sm font-semibold transition ${
-                  brandFilter === b.id
+                  brandFilter === b.brand_id
                     ? "bg-rose text-white shadow-soft"
                     : "border border-blush bg-white text-ink/70 hover:bg-pastel"
                 }`}
               >
-                {b.name}
+                {b.brand_name}
               </button>
             ))}
           </div>
@@ -180,11 +200,11 @@ export default function FoundationBrandsPage() {
                 Undertone
               </p>
               <div className="mt-2 flex flex-wrap gap-2">
-                {DIRECTORY_UNDERTONES.map((u) => (
+                {["warm", "cool", "neutral", "olive"].map((u) => (
                   <button
                     key={u}
                     onClick={() => setUndertone(undertone === u ? null : u)}
-                    className={`rounded-full px-4 py-1.5 text-xs font-semibold transition ${
+                    className={`rounded-full px-4 py-1.5 text-xs font-semibold capitalize transition ${
                       undertone === u
                         ? "bg-rose text-white"
                         : "bg-pastel/70 text-ink/70 hover:bg-blush"
@@ -200,11 +220,11 @@ export default function FoundationBrandsPage() {
                 Skin Depth
               </p>
               <div className="mt-2 flex flex-wrap gap-2">
-                {DIRECTORY_DEPTHS.map((d) => (
+                {["fairest", "light", "medium", "tan", "deep"].map((d) => (
                   <button
                     key={d}
                     onClick={() => setDepth(depth === d ? null : d)}
-                    className={`rounded-full px-4 py-1.5 text-xs font-semibold transition ${
+                    className={`rounded-full px-4 py-1.5 text-xs font-semibold capitalize transition ${
                       depth === d
                         ? "bg-rose text-white"
                         : "bg-pastel/70 text-ink/70 hover:bg-blush"
@@ -218,7 +238,7 @@ export default function FoundationBrandsPage() {
           </div>
           <div className="mt-4 flex items-center justify-between">
             <p className="text-xs text-ink/60">
-              {filtered.length} of {DIRECTORY_PRODUCTS.length} products
+              {filtered.length} of {allProducts.filter((p) => !p.is_placeholder).length} products
             </p>
             <button
               onClick={clearFilters}
@@ -247,7 +267,13 @@ export default function FoundationBrandsPage() {
           ) : (
             <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
               {filtered.map((p) => (
-                <ProductCard key={p.id} product={p} onOpen={setDetail} />
+                <ProductCard
+                  key={p.product_id}
+                  product={p}
+                  brandName={brands.find((b) => b.brand_id === p.brand_id)?.brand_name ?? p.brand_id}
+                  shadeCount={getShades({ productId: p.product_id }).length}
+                  onOpen={setDetail}
+                />
               ))}
             </div>
           )}
@@ -267,10 +293,10 @@ export default function FoundationBrandsPage() {
             <div className="flex items-start justify-between gap-4">
               <div>
                 <p className="text-xs font-semibold uppercase tracking-widest text-rose">
-                  {detail.brandName}
+                  {brands.find((b) => b.brand_id === detail.brand_id)?.brand_name}
                 </p>
                 <h3 className="mt-1 font-display text-2xl font-semibold">
-                  {detail.name}
+                  {detail.official_product_name}
                 </h3>
               </div>
               <button
@@ -283,44 +309,36 @@ export default function FoundationBrandsPage() {
             </div>
 
             <p className="mt-3 text-sm leading-relaxed text-ink/70">
-              {detail.description}
+              {detail.product_type.replace(/_/g, " ")} ·{" "}
+              {detail.product_source_type === "brand_website"
+                ? "sourced from the brand's official site"
+                : productSourceTypeText(detail.product_source_type)}
             </p>
-            <div className="mt-3 flex flex-wrap gap-2 text-[11px] font-semibold">
-              <span className="rounded-full bg-pastel px-3 py-1 text-ink/70">
-                {detail.shadeCount} shades in full range
-              </span>
-              <span className="rounded-full bg-pastel px-3 py-1 text-ink/70">
-                {detail.coverage} coverage
-              </span>
-              <span className="rounded-full bg-pastel px-3 py-1 text-ink/70">
-                {detail.finish} finish
-              </span>
-            </div>
 
             <h4 className="mt-6 font-display text-lg font-semibold">
-              Demonstration shade records
+              Shade records
             </h4>
             <p className="mt-1 text-xs text-ink/50">
-              {detail.shades.length} of {detail.shadeCount} shades shown · demo
-              data only
+              {detailShades.length} shades in the database · swatches shown
+              where the brand publishes them
             </p>
-            <div className="mt-4">
-              <ShadeList shades={detail.shades} />
+            <div className="mt-4 max-h-72 overflow-y-auto">
+              <ShadeList shades={detailShades} />
             </div>
 
             <div className="mt-6 rounded-3xl bg-cream px-5 py-3 text-center text-xs text-ink/50">
-              Demo data — shade names, codes and swatches are illustrative
-              samples, not official product specifications.
+              Shade data is sourced from brand and retailer listings. Records
+              without published swatches or descriptors are marked n/a, never
+              filled in.
             </div>
 
             <div className="mt-6 flex flex-wrap justify-center gap-3">
               <button
                 className="btn-primary"
                 onClick={() => {
+                  const id = detail.product_id;
                   setDetail(null);
-                  router.push(
-                    `/shade-matcher?brand=${detail.brandId}&product=${detail.id}`,
-                  );
+                  router.push(`/shade-matcher?brand=${detail.brand_id}&product=${id}`);
                 }}
               >
                 Find My Shade →
@@ -336,4 +354,9 @@ export default function FoundationBrandsPage() {
       <Footer />
     </>
   );
+}
+
+function productSourceTypeText(t) {
+  if (t === "retailer_unverified") return "sourced from a retailer (unverified by the brand)";
+  return (t ?? "").replace(/_/g, " ");
 }

@@ -8,16 +8,17 @@ import Footer from "@/components/Footer";
 import ShadeCard from "@/components/shade/ShadeCard";
 import ComparisonTray from "@/components/shade/ComparisonTray";
 import ComparisonModal from "@/components/shade/ComparisonModal";
+import { recommendShades } from "@/lib/ai/foundationShadeMatching.js";
 import {
-  BRANDS,
-  PRODUCTS,
-  COVERAGE_OPTIONS,
-  FINISH_OPTIONS,
-  demoMatchShades,
-} from "@/lib/shadeMatcher";
-import { SKIN_DEPTHS, UNDERTONES, SEASONS } from "@/lib/colourAnalysis";
+  getBrands,
+  getProducts,
+  getShades,
+  getShade,
+  getDatabaseStats,
+} from "@/lib/foundationDb.js";
 
 // ── Demo profile used when no Colour Analysis has been done ──────
+// Honest placeholder: clearly labelled in the UI when active.
 const DEMO_PROFILE = { skinDepth: "Light", undertone: "Warm", season: "Spring" };
 
 export default function ShadeMatcherPage() {
@@ -35,33 +36,56 @@ export default function ShadeMatcherPage() {
 function ShadeMatcherContent() {
   const searchParams = useSearchParams();
   const [profile, setProfile] = useState(null);
+  const [usingDemoProfile, setUsingDemoProfile] = useState(false);
   const [brandId, setBrandId] = useState(null);
   const [productId, setProductId] = useState(null);
   const [coverage, setCoverage] = useState(null);
   const [finish, setFinish] = useState(null);
   const [recs, setRecs] = useState(null);
   const [loading, setLoading] = useState(false);
-  const [compare, setCompare] = useState([]); // [{key, brand, product, shadeName, shadeCode, hex, undertone, skinDepth, score}]
+  const [matchError, setMatchError] = useState("");
+  const [compare, setCompare] = useState([]);
   const [showCompare, setShowCompare] = useState(false);
   const [favourites, setFavourites] = useState([]);
   const [showFavourites, setShowFavourites] = useState(false);
 
-  // Load colour-analysis profile (saved by results page in Phase 2 →
-  // demo fallback if the user hasn't completed an analysis yet)
+  const brands = useMemo(() => getBrands(), []);
+  const dbStats = useMemo(() => getDatabaseStats(), []);
+  const brandProducts = useMemo(
+    () => (brandId ? getProducts(brandId) : []),
+    [brandId],
+  );
+
+  // Load colour-analysis profile (saved by the results page with
+  // representativeLab + confidenceFacets). Falls back to a labelled demo
+  // profile only when no analysis has been completed on this device.
   useEffect(() => {
     try {
       const saved = JSON.parse(window.localStorage.getItem("slayde-profile"));
-      setProfile(saved ?? DEMO_PROFILE);
+      if (saved && saved.skinDepth && saved.undertone && saved.representativeLab) {
+        setProfile({
+          skinDepth: saved.skinDepth,
+          undertone: saved.undertone,
+          season: saved.season ?? null,
+          representativeLab: saved.representativeLab,
+          confidenceFacets: saved.confidenceFacets ?? null,
+        });
+        setUsingDemoProfile(false);
+      } else {
+        setProfile(DEMO_PROFILE);
+        setUsingDemoProfile(true);
+      }
     } catch {
       setProfile(DEMO_PROFILE);
+      setUsingDemoProfile(true);
     }
     setFavourites(JSON.parse(window.localStorage.getItem("slayde-favourites") ?? "[]"));
     // Deep-link preselection from the Brands Directory (?brand=&product=)
     const b = searchParams.get("brand");
     const p = searchParams.get("product");
-    if (b && PRODUCTS[b]) {
+    if (b && getBrands().some((x) => x.brand_id === b)) {
       setBrandId(b);
-      if (p && PRODUCTS[b].some((x) => x.id === p)) setProductId(p);
+      if (p && getProducts(b).some((x) => x.product_id === p)) setProductId(p);
     }
   }, [searchParams]);
 
@@ -74,26 +98,52 @@ function ShadeMatcherContent() {
     setBrandId(id);
     setProductId(null);
     setRecs(null);
+    setMatchError("");
   };
 
   const selectProduct = (id) => {
     setProductId(id);
     setRecs(null);
+    setMatchError("");
   };
 
   const getRecommendations = async () => {
     if (!brandId || !productId) return;
     setLoading(true);
     setRecs(null);
+    setMatchError("");
     setCompare([]);
     // ───────────────────────────────────────────────────────
-    // INTEGRATION POINT (Member 3 — database & matching)
-    // Replace demoMatchShades() with the real engine. Input and
-    // output contracts are documented in lib/shadeMatcher.js.
-    // ───────────────────────────────────────────────────────
+    // REAL ENGINE (Member 2) + REAL DATABASE (Member 3).
+    // recommendShades() reads shade records via lib/foundationDb.js
+    // and returns Colour-strategy (ΔE00 vs the user's representativeLab)
+    // or Descriptor-strategy matches with honest confidence + warnings.
+    // ─────────────────────────────────────────────────────────
     try {
-      const result = await demoMatchShades({ profile, brandId, productId, coverage, finish });
+      const result = await recommendShades({
+        profile: {
+          skinDepth: profile.skinDepth,
+          undertone: profile.undertone,
+          representativeLab: profile.representativeLab ?? undefined,
+          confidence: {
+            depth: profile.confidenceFacets?.depth ?? undefined,
+            undertone: profile.confidenceFacets?.undertone ?? undefined,
+          },
+        },
+        brandId,
+        productId,
+        preferences: {
+          coverage: coverage ?? undefined,
+          finish: finish ?? undefined,
+          maxResults: 12,
+        },
+      });
       setRecs(result);
+    } catch (e) {
+      setMatchError(
+        e?.message ||
+          "Shade matching could not be completed for this selection.",
+      );
     } finally {
       setLoading(false);
     }
@@ -107,19 +157,29 @@ function ShadeMatcherContent() {
     );
   };
 
-  const favShades = useMemo(() => {
-    // Expand favourite keys into shade objects for the favourites panel
-    if (!recs) return [];
+  const favEntries = useMemo(() => {
+    // Favourite keys are "BrandName|ProductName|ShadeName|shadeId".
+    // Resolve swatches/descriptors from the real database — never invented.
     return favourites
-      .map((k) => {
-        const [brandName, productName, shadeCode] = k.split("|");
-        const m = recs.matches?.find((x) => x.shadeCode === shadeCode);
-        return m
-          ? { key: k, brandName, productName, ...m, hex: m.hex }
-          : null;
+      .map((key) => {
+        const parts = key.split("|");
+        const shadeId = parts[3];
+        const shade = shadeId ? getShade(shadeId) : null;
+        if (!shade) return null;
+        const brand = brands.find((b) => b.brand_id === shade.brand_id);
+        const product = getProducts().find((p) => p.product_id === shade.product_id);
+        return {
+          key,
+          brandName: brand?.brand_name ?? parts[0],
+          productName: product?.official_product_name ?? parts[1],
+          shadeName: shade.shade_name,
+          shadeCode: shade.shade_code ?? shade.shade_name,
+          hex: shade.hex_swatch, // may be null — no swatch in the database
+          undertone: shade.undertone,
+        };
       })
       .filter(Boolean);
-  }, [favourites, recs]);
+  }, [favourites, brands]);
 
   const reset = () => {
     setBrandId(null);
@@ -130,6 +190,7 @@ function ShadeMatcherContent() {
     setCompare([]);
     setShowCompare(false);
     setShowFavourites(false);
+    setMatchError("");
   };
 
   return (
@@ -144,11 +205,18 @@ function ShadeMatcherContent() {
           </h1>
           <p className="mx-auto mt-4 max-w-xl text-sm leading-relaxed text-ink/70">
             Pick a brand and product, tell us your preferences, and SLAYDE AI
-            will recommend foundation shades for your profile.{" "}
-            <strong className="text-rose">Demo mode:</strong> shades shown are
-            illustrative samples — not official product data or verified
-            matches.
+            will recommend foundation shades for your profile — matched from{" "}
+            {dbStats.shades} real shade records across {dbStats.brands} brands.
           </p>
+          {usingDemoProfile && (
+            <p className="mx-auto mt-3 max-w-xl rounded-2xl bg-pastel px-5 py-2 text-xs font-medium text-ink/70">
+              No colour analysis found on this device — colour matching needs
+              your analysed skin tone.{" "}
+              <Link href="/colour-analysis" className="font-semibold text-rose hover:underline">
+                Run your analysis first →
+              </Link>
+            </p>
+          )}
         </div>
 
         {/* 1 · Skin profile summary */}
@@ -166,9 +234,16 @@ function ShadeMatcherContent() {
                   <span className="rounded-full bg-white px-4 py-1.5 shadow-card">
                     Undertone: <span className="text-rose">{profile.undertone}</span>
                   </span>
-                  <span className="rounded-full bg-white px-4 py-1.5 shadow-card">
-                    Season: <span className="text-rose">{profile.season}</span>
-                  </span>
+                  {profile.season && (
+                    <span className="rounded-full bg-white px-4 py-1.5 shadow-card">
+                      Season: <span className="text-rose">{profile.season}</span>
+                    </span>
+                  )}
+                  {profile.representativeLab && (
+                    <span className="rounded-full bg-white px-4 py-1.5 shadow-card">
+                      Lab: L{profile.representativeLab.L} a{profile.representativeLab.a} b{profile.representativeLab.b}
+                    </span>
+                  )}
                 </div>
               ) : (
                 <p className="mt-2 text-sm text-ink/60">Loading…</p>
@@ -178,24 +253,27 @@ function ShadeMatcherContent() {
               ↺ Re-run Colour Analysis
             </Link>
           </div>
-          <p className="mt-4 text-xs text-ink/50">
-            {profile && profile.season
-              ? `Based on your ${profile.season} colour analysis.`
-              : "Complete a colour analysis to personalise these results."}
-          </p>
+          {profile?.confidenceFacets && (
+            <p className="mt-4 text-xs text-ink/50">
+              Analysis confidence — depth {profile.confidenceFacets.depth ?? "—"}%,
+              undertone {profile.confidenceFacets.undertone ?? "—"}%.{" "}
+              {profile.undertone === "Uncertain" &&
+                "Undertone was Uncertain, so matches are indicative only."}
+            </p>
+          )}
         </section>
 
         {/* 2 · Brand selection */}
         <section className="mt-12">
           <h2 className="font-display text-2xl font-semibold">1 · Choose a Brand</h2>
-          <div className="mt-5 grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-5">
-            {BRANDS.map((b) => {
-              const active = brandId === b.id;
+          <div className="mt-5 grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-4">
+            {brands.map((b) => {
+              const active = brandId === b.brand_id;
               return (
                 <button
-                  key={b.id}
-                  onClick={() => selectBrand(b.id)}
-                  className={`rounded-4xl border-2 p-6 text-center transition ${
+                  key={b.brand_id}
+                  onClick={() => selectBrand(b.brand_id)}
+                  className={`rounded-4xl border-2 p-5 text-center transition ${
                     active
                       ? "border-rose bg-pastel shadow-soft"
                       : "border-blush bg-white shadow-card hover:-translate-y-0.5 hover:shadow-soft"
@@ -203,13 +281,16 @@ function ShadeMatcherContent() {
                 >
                   <div
                     className="mx-auto flex h-12 w-12 items-center justify-center rounded-full font-display text-lg font-bold text-white"
-                    style={{ backgroundColor: b.accent }}
+                    style={{ backgroundColor: "#D9A6B5" }}
                   >
-                    {b.name.charAt(0)}
+                    {b.brand_name.charAt(0)}
                     {active && <span className="ml-0.5 text-xs">✓</span>}
                   </div>
-                  <p className="mt-3 text-sm font-semibold">{b.name}</p>
-                  <p className="mt-0.5 text-[11px] text-ink/60">{b.tagline}</p>
+                  <p className="mt-3 text-sm font-semibold">{b.brand_name}</p>
+                  <p className="mt-0.5 text-[11px] text-ink/60">
+                    {b.category === "local" ? "Local brand" : "International"} ·{" "}
+                    {getProducts(b.brand_id).length} products
+                  </p>
                 </button>
               );
             })}
@@ -223,12 +304,12 @@ function ShadeMatcherContent() {
               2 · Choose a Product
             </h2>
             <div className="mt-5 grid gap-4 md:grid-cols-2">
-              {PRODUCTS[brandId].map((p) => {
-                const active = productId === p.id;
+              {brandProducts.map((p) => {
+                const active = productId === p.product_id;
                 return (
                   <button
-                    key={p.id}
-                    onClick={() => selectProduct(p.id)}
+                    key={p.product_id}
+                    onClick={() => selectProduct(p.product_id)}
                     className={`flex items-center justify-between rounded-4xl border-2 p-6 text-left transition ${
                       active
                         ? "border-rose bg-pastel shadow-soft"
@@ -236,9 +317,13 @@ function ShadeMatcherContent() {
                     }`}
                   >
                     <div>
-                      <p className="font-display text-lg font-semibold">{p.name}</p>
+                      <p className="font-display text-lg font-semibold">
+                        {p.official_product_name}
+                      </p>
                       <p className="mt-1 text-xs text-ink/60">
-                        {p.finish} finish · {p.shades} shades in range
+                        {p.product_type.replace(/_/g, " ")} ·{" "}
+                        {getShades({ productId: p.product_id }).length} shades
+                        {p.is_placeholder ? " · placeholder listing" : ""}
                       </p>
                     </div>
                     <span
@@ -268,7 +353,7 @@ function ShadeMatcherContent() {
                   Coverage
                 </p>
                 <div className="mt-3 flex flex-wrap gap-2">
-                  {COVERAGE_OPTIONS.map((c) => (
+                  {["Light", "Medium", "Full"].map((c) => (
                     <button
                       key={c}
                       onClick={() => setCoverage(coverage === c ? null : c)}
@@ -288,7 +373,7 @@ function ShadeMatcherContent() {
                   Finish
                 </p>
                 <div className="mt-3 flex flex-wrap gap-2">
-                  {FINISH_OPTIONS.map((f) => (
+                  {["Matte", "Natural", "Radiant"].map((f) => (
                     <button
                       key={f}
                       onClick={() => setFinish(finish === f ? null : f)}
@@ -304,6 +389,11 @@ function ShadeMatcherContent() {
                 </div>
               </div>
             </div>
+            <p className="mt-3 text-center text-xs text-ink/50">
+              Coverage and finish are recorded with your request — the current
+              database does not yet carry this data, so no shades are filtered
+              by it.
+            </p>
             <div className="mt-8 text-center">
               <button className="btn-primary !px-12 !py-4 text-base" onClick={getRecommendations}>
                 ✨ Find My Shades
@@ -330,6 +420,24 @@ function ShadeMatcherContent() {
           </div>
         )}
 
+        {/* Error */}
+        {matchError && !loading && (
+          <div className="mt-12 rounded-4xl border border-blush bg-white p-10 text-center shadow-card">
+            <p className="text-3xl">😔</p>
+            <p className="mt-3 font-display text-xl font-semibold">
+              Matching could not be completed
+            </p>
+            <p className="mx-auto mt-2 max-w-md text-sm text-ink/70">{matchError}</p>
+            {!profile?.representativeLab && (
+              <p className="mx-auto mt-3 max-w-md text-xs text-ink/50">
+                This product&apos;s shades are matched by colour distance, which
+                needs your analysed skin tone (representativeLab). Complete the
+                Colour Analysis first, then return here.
+              </p>
+            )}
+          </div>
+        )}
+
         {/* 5 · Recommendations */}
         {recs && !loading && (
           <section className="mt-12">
@@ -353,10 +461,26 @@ function ShadeMatcherContent() {
               </div>
             </div>
             <p className="mt-2 text-sm text-ink/60">
-              {recs.brandName} · {recs.productName} — best matches for your{" "}
-              {profile.undertone.toLowerCase()} undertone and{" "}
-              {profile.skinDepth.toLowerCase()} depth.
+              {recs.brandName} · {recs.productName ?? "whole brand"} —{" "}
+              {recs.strategy === "colour"
+                ? "colour-distance matching against your analysed skin tone"
+                : "descriptor matching from published shade information"}
+              .
             </p>
+
+            {/* Engine warnings — honesty layer */}
+            {recs.warnings?.length > 0 && (
+              <div className="mt-4 rounded-3xl border border-blush bg-pastel/60 p-5">
+                <ul className="space-y-1.5">
+                  {recs.warnings.map((w, i) => (
+                    <li key={i} className="flex items-start gap-2 text-xs text-ink/70">
+                      <span className="mt-0.5 text-rose">ℹ</span>
+                      <span>{w.message}</span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            )}
 
             {/* Favourites panel */}
             {showFavourites && (
@@ -364,23 +488,28 @@ function ShadeMatcherContent() {
                 <h3 className="font-display text-lg font-semibold">
                   Saved Shades
                 </h3>
-                {favShades.length === 0 ? (
+                {favEntries.length === 0 ? (
                   <p className="mt-2 text-sm text-ink/60">
                     No favourites yet — tap “♡ Save” on any shade card.
                   </p>
                 ) : (
                   <ul className="mt-3 flex flex-wrap gap-3">
-                    {favShades.map((f) => (
+                    {favEntries.map((f) => (
                       <li
                         key={f.key}
                         className="flex items-center gap-2 rounded-full bg-white py-1.5 pl-1.5 pr-4 shadow-card"
                       >
-                        <span
-                          className="h-7 w-7 rounded-full border border-white shadow"
-                          style={{ backgroundColor: f.hex }}
-                        />
+                        {f.hex ? (
+                          <span
+                            className="h-7 w-7 rounded-full border border-white shadow"
+                            style={{ backgroundColor: f.hex }}
+                          />
+                        ) : (
+                          <span className="flex h-7 w-7 items-center justify-center rounded-full bg-pastel text-[10px] text-ink/50">
+                            n/a
+                          </span>
+                        )}
                         <span className="text-xs font-semibold">{f.shadeName}</span>
-                        <span className="text-[11px] text-ink/50">{f.shadeCode}</span>
                         <button
                           onClick={() =>
                             persistFavourites(favourites.filter((k) => k !== f.key))
@@ -397,40 +526,53 @@ function ShadeMatcherContent() {
               </div>
             )}
 
-            <div className="mt-6 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
-              {recs.matches.map((m, i) => {
-                const key = `${recs.brandName}|${recs.productName}|${m.shadeCode}`;
-                const entry = {
-                  key,
-                  brand: recs.brandName,
-                  product: recs.productName,
-                  shadeName: m.shadeName,
-                  shadeCode: m.shadeCode,
-                  hex: m.hex,
-                  undertone: m.undertone,
-                  skinDepth: m.skinDepth,
-                  score: m.score,
-                };
-                return (
-                  <ShadeCard
-                    key={key}
-                    brandName={recs.brandName}
-                    productName={recs.productName}
-                    match={m}
-                    rank={i + 1}
-                    favourites={favourites}
-                    onFavouritesChange={persistFavourites}
-                    selected={compare.some((s) => s.key === key)}
-                    onToggleCompare={() => toggleCompare(entry)}
-                  />
-                );
-              })}
-            </div>
+            {/* Match cards */}
+            {recs.matches.length === 0 ? (
+              <p className="mt-6 rounded-3xl bg-cream px-5 py-6 text-center text-sm text-ink/60">
+                No eligible shades could be matched for this selection —{" "}
+                {recs.quality?.reason ?? "the database has no interpretable records for it"}.
+              </p>
+            ) : (
+              <div className="mt-6 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+                {recs.matches.map((m, i) => {
+                  const key = `${recs.brandName}|${recs.productName ?? ""}|${m.shadeName}|${m.shadeId}`;
+                  const entry = {
+                    key,
+                    brand: recs.brandName,
+                    product: recs.productName ?? "",
+                    shadeName: m.shadeName,
+                    shadeCode: m.shadeCode,
+                    hex: m.hex,
+                    undertone: m.undertone,
+                    skinDepth: m.skinDepth,
+                    score: m.score,
+                  };
+                  return (
+                    <ShadeCard
+                      key={key}
+                      brandName={recs.brandName}
+                      productName={recs.productName ?? ""}
+                      match={m}
+                      rank={i + 1}
+                      favourites={favourites}
+                      onFavouritesChange={persistFavourites}
+                      selected={compare.some((s) => s.key === key)}
+                      onToggleCompare={() => toggleCompare(entry)}
+                    />
+                  );
+                })}
+              </div>
+            )}
 
             <p className="mt-6 rounded-3xl bg-cream px-5 py-3 text-center text-xs text-ink/50">
-              Demo mode — shade names, codes and swatches are illustrative
-              samples only, not official product specifications or verified
-              matches.
+              Shade records come from the SLAYDE foundation database
+              ({dbStats.shadesByVerificationStatus?.brand_swatch_data ?? 0} with official
+              swatches,{" "}
+              {dbStats.shadesByVerificationStatus?.digitally_derived_estimate ?? 0} digital
+              estimates,{" "}
+              {dbStats.shadesByVerificationStatus?.brand_listed_only ?? 0} descriptor-only).
+              Scores are relative rankings, not guarantees — always test foundation in
+              natural light before buying.
             </p>
           </section>
         )}
@@ -445,7 +587,6 @@ function ShadeMatcherContent() {
       {showCompare && (
         <ComparisonModal shades={compare} onClose={() => setShowCompare(false)} />
       )}
-      {/* Compare CTA appears once 2+ shades are selected */}
       {compare.length >= 2 && !showCompare && (
         <div className="fixed bottom-20 inset-x-0 z-40 flex justify-center">
           <button className="btn-primary shadow-soft" onClick={() => setShowCompare(true)}>

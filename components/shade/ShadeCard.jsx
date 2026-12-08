@@ -13,7 +13,8 @@ export default function ShadeCard({
   onToggleCompare,
   dimmed = false,
 }) {
-  const key = `${brandName}|${productName}|${match.shadeCode}`;
+  // Favourite key embeds the real database shade_id for exact lookup later.
+  const key = `${brandName}|${productName}|${match.shadeName}|${match.shadeId}`;
   return (
     <div
       className={`rounded-4xl border bg-white p-6 shadow-card transition ${
@@ -40,17 +41,35 @@ export default function ShadeCard({
       </div>
 
       <div className="mt-4 flex items-center gap-4">
-        <div
-          className="h-16 w-16 shrink-0 rounded-2xl border border-white shadow-card"
-          style={{ backgroundColor: match.hex }}
-          title={match.hex}
-        />
+        {match.hex ? (
+          <div
+            className="h-16 w-16 shrink-0 rounded-2xl border border-white shadow-card"
+            style={{ backgroundColor: match.hex }}
+            title={match.hex}
+          />
+        ) : (
+          // No published swatch — shown honestly, never fabricated.
+          <div
+            className="flex h-16 w-16 shrink-0 items-center justify-center rounded-2xl border border-blush bg-pastel text-[10px] font-bold text-ink/40"
+            title="No official swatch published for this shade"
+          >
+            no
+            <br />
+            swatch
+          </div>
+        )}
         <div className="flex-1 text-sm text-ink/70">
           <p>
-            Undertone: <strong className="text-ink">{match.undertone}</strong>
+            Undertone:{" "}
+            <strong className="text-ink">
+              {match.undertone ?? "not published"}
+            </strong>
           </p>
           <p>
-            Approx. depth: <strong className="text-ink">{match.skinDepth}</strong>
+            Depth:{" "}
+            <strong className="text-ink">
+              {match.skinDepth ?? "not published"}
+            </strong>
           </p>
         </div>
       </div>
@@ -58,7 +77,11 @@ export default function ShadeCard({
       {/* score bar */}
       <div className="mt-4">
         <div className="flex items-center justify-between text-xs font-semibold">
-          <span className="text-ink/60">Match compatibility</span>
+          <span className="text-ink/60">
+            {match.evidenceType === "colour_distance"
+              ? "Colour match (ΔE00)"
+              : "Descriptor match"}
+          </span>
           <span className="text-rose">{match.score}%</span>
         </div>
         <div className="mt-1.5 h-2.5 w-full overflow-hidden rounded-full bg-pastel">
@@ -67,6 +90,12 @@ export default function ShadeCard({
             style={{ width: `${match.score}%` }}
           />
         </div>
+        <p className="mt-1 text-[11px] text-ink/50">
+          confidence {match.confidence}% ·{" "}
+          {match.approximate
+            ? "approximate — swatch vs skin comparison"
+            : "from published shade descriptions"}
+        </p>
       </div>
 
       <p className="mt-3 text-xs leading-relaxed text-ink/70">{match.reason}</p>

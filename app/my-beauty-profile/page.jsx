@@ -5,7 +5,7 @@ import Link from "next/link";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { readFavourites } from "@/lib/favourites";
-import { DIRECTORY_PRODUCTS } from "@/lib/brandDirectory";
+import { getShade, getBrands, getProducts } from "@/lib/foundationDb";
 import {
   SEASON_DATA,
   DEPTH_INFO,
@@ -35,22 +35,28 @@ export default function BeautyProfilePage() {
   const seasonData = profile?.season ? SEASON_DATA[profile.season] : null;
 
   const favShades = useMemo(() => {
-    // Favourite keys are "BrandName|ProductName|ShadeCode". Enrich each with
-    // the swatch hex by looking it up in the demo shade catalogues.
+    // Favourite keys are "BrandName|ProductName|ShadeName|shadeId".
+    // Resolve each against the real foundation database — swatches shown
+    // only when the database publishes one; never invented.
+    const brands = getBrands();
+    const products = getProducts();
     return favourites
       .map((key) => {
-        const [brandName, productName, shadeCode] = key.split("|");
-        let hex = null;
-        let shadeName = shadeCode;
-        for (const product of DIRECTORY_PRODUCTS) {
-          const match = product.shades.find((s) => s.shadeCode === shadeCode);
-          if (match) {
-            hex = match.hex;
-            shadeName = match.shadeName;
-            break;
-          }
-        }
-        return { key, brandName, productName, shadeCode, shadeName, hex };
+        const parts = key.split("|");
+        const shadeId = parts[3];
+        if (!shadeId) return null;
+        const shade = getShade(shadeId);
+        if (!shade) return null;
+        const brand = brands.find((b) => b.brand_id === shade.brand_id);
+        const product = products.find((p) => p.product_id === shade.product_id);
+        return {
+          key,
+          brandName: brand?.brand_name ?? parts[0],
+          productName: product?.official_product_name ?? parts[1],
+          shadeName: shade.shade_name,
+          shadeCode: shade.shade_code ?? shade.shade_name,
+          hex: shade.hex_swatch,
+        };
       })
       .filter(Boolean);
   }, [favourites]);
@@ -170,7 +176,7 @@ export default function BeautyProfilePage() {
                   )}
 
                   <p className="mt-4 text-xs text-ink/50">
-                    Saved from your colour analysis on this device · demo analysis mode
+                    Saved from your colour analysis on this device
                   </p>
                 </>
               )}

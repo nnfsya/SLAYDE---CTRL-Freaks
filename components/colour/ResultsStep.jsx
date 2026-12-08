@@ -9,7 +9,7 @@ import {
   UNDERTONE_INFO,
 } from "@/lib/colourAnalysis";
 
-function SelectorRow({ label, options, infoMap, value }) {
+function SelectorRow({ label, options, infoMap, value, uncertainNote }) {
   return (
     <div className="rounded-4xl border border-blush bg-white p-6 shadow-card">
       <h3 className="text-xs font-semibold uppercase tracking-widest text-rose">
@@ -33,7 +33,7 @@ function SelectorRow({ label, options, infoMap, value }) {
           );
         })}
       </div>
-      {value && infoMap[value] && (
+      {value && infoMap[value] ? (
         <p className="mt-3 flex items-center gap-2 text-sm text-ink/70">
           <span
             className="h-4 w-4 rounded-full border border-white shadow"
@@ -41,15 +41,20 @@ function SelectorRow({ label, options, infoMap, value }) {
           />
           {infoMap[value].note}
         </p>
-      )}
+      ) : uncertainNote ? (
+        <p className="mt-3 text-sm text-ink/70">{uncertainNote}</p>
+      ) : null}
     </div>
   );
 }
 
-export default function ResultsStep({ result, preview, onRestart }) {
+export default function ResultsStep({ result, extras, preview, onRestart }) {
   const season = result.season;
 
-  // Save profile for the Shade Matcher (Phase 3 integration)
+  // Save profile for the Shade Matcher — includes representativeLab and
+  // per-facet confidences so the future recommendShades() call (AI
+  // Module 6) has everything it requires. Values come straight from the
+  // AI pipeline; nothing is substituted or defaulted here.
   if (typeof window !== "undefined") {
     window.localStorage.setItem(
       "slayde-profile",
@@ -58,9 +63,26 @@ export default function ResultsStep({ result, preview, onRestart }) {
         undertone: result.undertone,
         season,
         confidence: result.confidence,
+        confidenceFacets: extras?.confidenceFacets ?? null,
+        representativeLab: extras?.representativeLab ?? null,
+        savedAt: new Date().toISOString(),
       }),
     );
   }
+
+  // AI honesty layer: warnings and narrative straight from the modules.
+  const warnings = extras?.warnings ?? [];
+  const narrative = extras?.narrative ?? null;
+  const facets = extras?.confidenceFacets ?? null;
+  const alternativeSeason = extras?.seasonResult?.alternativeSeason ?? null;
+  // "Uncertain" outputs are displayed honestly: no chip is highlighted.
+  const isUndertoneUncertain = result.undertone === "Uncertain";
+  const isSeasonUncertain = season === "Uncertain";
+  // CTA sentence needs a lowercase form; "uncertain" reads awkwardly, so
+  // phrase it neutrally rather than pretending a classification exists.
+  const undertonePhrase = isUndertoneUncertain
+    ? "your analysed colouring"
+    : `your ${result.undertone.toLowerCase()} undertone`;
 
   return (
     <div className="mx-auto max-w-5xl">
@@ -72,6 +94,9 @@ export default function ResultsStep({ result, preview, onRestart }) {
         </h2>
         <p className="mt-3 text-sm text-ink/60">
           SLAYDE AI colour analysis · {result.confidence}% confidence
+          {facets && (facets.depth ?? facets.undertone ?? facets.season) !== null && (
+            <> · depth {facets.depth ?? "—"}% / undertone {facets.undertone ?? "—"}% / season {facets.season ?? "—"}%</>
+          )}
         </p>
       </div>
 
@@ -88,6 +113,7 @@ export default function ResultsStep({ result, preview, onRestart }) {
           options={UNDERTONES}
           infoMap={UNDERTONE_INFO}
           value={result.undertone}
+          uncertainNote="Your undertone could not be determined confidently from this photo — no classification is forced. A new selfie in bright, natural daylight usually resolves it."
         />
         <div className="rounded-4xl border border-blush bg-white p-6 shadow-card">
           <h3 className="text-xs font-semibold uppercase tracking-widest text-rose">
@@ -111,11 +137,36 @@ export default function ResultsStep({ result, preview, onRestart }) {
               );
             })}
           </div>
-          <p className="mt-3 text-sm text-ink/70">
-            Warm, cool or neutral — the palette family that flatters you most.
-          </p>
+          {isSeasonUncertain ? (
+            <p className="mt-3 text-sm text-ink/70">
+              Your season could not be determined confidently from this photo.
+              The palette below is an exploratory selection — retake the photo
+              in bright, natural daylight for a personal season.
+            </p>
+          ) : (
+            <p className="mt-3 text-sm text-ink/70">
+              Warm, cool or neutral — the palette family that flatters you most.
+            </p>
+          )}
         </div>
       </div>
+
+      {/* AI warnings — honesty layer from the modules themselves */}
+      {warnings.length > 0 && (
+        <div className="mt-6 rounded-4xl border border-blush bg-pastel/60 p-6">
+          <h3 className="font-display text-lg font-semibold">
+            Analysis Notes
+          </h3>
+          <ul className="mt-3 space-y-2">
+            {warnings.map((w, i) => (
+              <li key={i} className="flex items-start gap-2 text-sm text-ink/70">
+                <span className="mt-0.5 text-rose">ℹ</span>
+                <span>{w.message}</span>
+              </li>
+            ))}
+          </ul>
+        </div>
+      )}
 
       {/* Characteristics */}
       <div className="mt-6 rounded-4xl border border-blush bg-gradient-to-r from-pastel to-cream p-8">
@@ -133,6 +184,22 @@ export default function ResultsStep({ result, preview, onRestart }) {
           ))}
         </ul>
       </div>
+
+      {/* Palette narrative — the AI's "why" for this palette */}
+      {narrative && (
+        <div className="mt-6 rounded-4xl border border-blush bg-white p-6 shadow-card">
+          <h3 className="font-display text-lg font-semibold">
+            Why these colours?
+          </h3>
+          <p className="mt-2 text-sm leading-relaxed text-ink/70">{narrative}</p>
+          {alternativeSeason && (
+            <p className="mt-2 text-xs text-ink/50">
+              &ldquo;{alternativeSeason}&rdquo; also scored close — colours from that
+              palette may suit you too.
+            </p>
+          )}
+        </div>
+      )}
 
       {/* Personal palette */}
       <div className="mt-10">
@@ -180,8 +247,7 @@ export default function ResultsStep({ result, preview, onRestart }) {
           Ready for your foundation match?
         </h3>
         <p className="mt-2 text-sm text-ink/70">
-          Use your {result.undertone.toLowerCase()} undertone to find your exact
-          shade.
+          Use {undertonePhrase} to find your exact shade.
         </p>
         <div className="mt-6 flex flex-wrap justify-center gap-4">
           <Link href="/shade-matcher" className="btn-primary bg-white !text-rose">
